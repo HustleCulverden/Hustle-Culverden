@@ -169,6 +169,63 @@ input:focus,select:focus,textarea:focus{border-color:var(--red);box-shadow:0 0 0
 .detail-set:last-child{border-bottom:none}
 .detail-set-num{color:var(--text-muted);text-align:center;font-weight:600}
 .detail-set-val{text-align:center;font-weight:500}
+
+.prog-card{background:var(--card);border:0.5px solid var(--border);border-radius:16px;overflow:hidden;margin-bottom:12px;cursor:pointer;transition:transform .12s}
+.prog-card:active{transform:scale(0.985)}
+.prog-card-header{padding:16px;color:#fff}
+.prog-card-icon{font-size:28px;margin-bottom:8px}
+.prog-card-name{font-size:17px;font-weight:700;letter-spacing:-0.3px;margin-bottom:4px}
+.prog-card-meta{font-size:13px;opacity:0.75;display:flex;gap:10px}
+.prog-card-body{padding:12px 16px;display:flex;justify-content:space-between;align-items:center}
+.prog-card-desc{font-size:13px;color:var(--text-muted);flex:1;margin-right:12px;line-height:1.4}
+.prog-active-badge{background:var(--red);color:#fff;border-radius:8px;padding:5px 12px;font-size:12px;font-weight:700;flex-shrink:0}
+.phase-block{background:var(--secondary-bg);border-radius:12px;padding:14px;margin-bottom:12px}
+.phase-title{font-size:15px;font-weight:700;margin-bottom:4px;letter-spacing:-0.2px}
+.phase-note{font-size:12px;color:var(--text-muted);margin-bottom:12px;line-height:1.4}
+.session-item{background:var(--card);border:0.5px solid var(--border);border-radius:12px;margin-bottom:8px;overflow:hidden}
+.session-item-head{padding:12px 14px;display:flex;justify-content:space-between;align-items:center;cursor:pointer}
+.session-item-name{font-size:14px;font-weight:600;letter-spacing:-0.2px}
+.session-item-count{font-size:12px;color:var(--text-muted)}
+.session-ex-list{padding:8px 14px 12px;border-top:0.5px solid var(--border)}
+.session-ex-row{display:grid;grid-template-columns:1fr auto;gap:8px;padding:7px 0;border-bottom:0.5px solid var(--border);align-items:start}
+.session-ex-row:last-child{border-bottom:none}
+.session-ex-name{font-size:13px;font-weight:600;margin-bottom:2px}
+.session-ex-detail{font-size:12px;color:var(--text-muted)}
+.session-ex-sets{font-size:12px;color:var(--red);font-weight:700;white-space:nowrap}
+.prog-week-tracker{background:var(--card);border:0.5px solid var(--border);border-radius:16px;padding:16px;margin-bottom:14px}
+.week-dots{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}
+.week-dot{width:28px;height:28px;border-radius:50%;border:1.5px solid var(--border);display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;color:var(--text-muted)}
+.week-dot.done{background:#1B6B3A;border-color:#1B6B3A;color:#fff}
+.week-dot.current{background:var(--red);border-color:var(--red);color:#fff}
+.active-prog-banner-inner{background:linear-gradient(135deg,#1a1a2e,#16213e);border-radius:16px;padding:16px;color:#fff}
+
+.cardio-type-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:16px}
+.cardio-type-btn{padding:14px 8px;border-radius:12px;border:1.5px solid var(--border);background:var(--card);cursor:pointer;font-family:inherit;transition:all .15s;text-align:center}
+.cardio-type-btn.selected{border-color:var(--red);background:rgba(230,57,70,0.07)}
+.cardio-type-btn .ct-icon{font-size:26px;margin-bottom:5px}
+.cardio-type-btn .ct-name{font-size:12px;font-weight:600;color:var(--text)}
+.cardio-log-item{padding:13px 16px;border-bottom:0.5px solid var(--border);display:flex;justify-content:space-between;align-items:center}
+.cardio-log-item:last-child{border-bottom:none}
+.cardio-log-name{font-size:15px;font-weight:600;letter-spacing:-0.2px;margin-bottom:3px}
+.cardio-log-meta{font-size:12px;color:var(--text-muted)}
+.cardio-stat{background:var(--secondary-bg);border-radius:10px;padding:12px;text-align:center}
+.cardio-stat-val{font-size:20px;font-weight:700;letter-spacing:-0.5px}
+.cardio-stat-lbl{font-size:11px;color:var(--text-muted);margin-top:2px;font-weight:500}
+.intensity-bar{display:flex;gap:4px;margin-top:6px}
+.intensity-pip{flex:1;height:6px;border-radius:3px;background:var(--border)}
+.intensity-pip.active{background:var(--red)}
+.zone-label{font-size:11px;color:var(--text-muted);margin-top:4px}
+.quick-log-section{margin-bottom:20px}
+.quick-log-section-title{font-size:13px;font-weight:700;color:var(--text-muted);letter-spacing:0.5px;margin-bottom:10px;text-transform:uppercase}
+.free-ex-row{background:var(--card);border:0.5px solid var(--border);border-radius:12px;padding:12px 14px;margin-bottom:8px}
+.free-ex-name{font-size:15px;font-weight:600;margin-bottom:10px;color:var(--text)}
+.free-sets-wrap{display:grid;grid-template-columns:repeat(auto-fill,minmax(80px,1fr));gap:8px}
+.free-set-cell{background:var(--secondary-bg);border-radius:8px;padding:8px;text-align:center}
+.free-set-num{font-size:10px;color:var(--text-muted);font-weight:600;margin-bottom:4px}
+.free-set-val{font-size:14px;font-weight:700}
+.tab-switcher{display:flex;background:var(--secondary-bg);border-radius:12px;padding:3px;margin-bottom:16px}
+.tab-switch-btn{flex:1;padding:9px;border:none;background:transparent;border-radius:10px;font-size:14px;font-weight:600;cursor:pointer;font-family:inherit;color:var(--text-muted);transition:all .15s}
+.tab-switch-btn.active{background:var(--card);color:var(--text);box-shadow:0 1px 3px rgba(0,0,0,0.1)}
 </style>
 </head>
 <body>
@@ -207,9 +264,14 @@ input:focus,select:focus,textarea:focus{border-color:var(--red);box-shadow:0 0 0
       </div>
 
       <div class="metric-row">
-        <div class="metric"><div class="metric-val" id="m-total">0</div><div class="metric-lbl">Total</div></div>
+        <div class="metric"><div class="metric-val" id="m-total">0</div><div class="metric-lbl">Workouts</div></div>
         <div class="metric"><div class="metric-val" id="m-week">0</div><div class="metric-lbl">This week</div></div>
-        <div class="metric"><div class="metric-val" id="m-sets">0</div><div class="metric-lbl">Sets</div></div>
+        <div class="metric"><div class="metric-val" id="m-sets">0</div><div class="metric-lbl">Total sets</div></div>
+      </div>
+      <div class="metric-row" style="margin-top:-4px">
+        <div class="metric"><div class="metric-val" id="m-cardio-total">0</div><div class="metric-lbl">Cardio sessions</div></div>
+        <div class="metric"><div class="metric-val" id="m-cardio-min">0</div><div class="metric-lbl">Cardio min</div></div>
+        <div class="metric"><div class="metric-val" id="m-cardio-km">0</div><div class="metric-lbl">Cardio km</div></div>
       </div>
 
       <div class="card">
@@ -232,19 +294,89 @@ input:focus,select:focus,textarea:focus{border-color:var(--red);box-shadow:0 0 0
     <!-- LOG -->
     <div id="page-log" class="page">
       <div id="pre-workout">
-        <div class="card">
-          <div class="card-title">New workout</div>
-          <div class="form-group">
-            <label>Session name</label>
-            <input type="text" id="wname" placeholder="e.g. Push Day" autocomplete="off" />
-          </div>
-          <button class="btn btn-primary btn-full" onclick="beginWorkout()">Begin workout</button>
+        <div class="tab-switcher">
+          <button class="tab-switch-btn active" id="ltab-strength" onclick="switchLogTab('strength')">Strength</button>
+          <button class="tab-switch-btn" id="ltab-cardio" onclick="switchLogTab('cardio')">Cardio</button>
+          <button class="tab-switch-btn" id="ltab-quick" onclick="switchLogTab('quick')">Quick log</button>
         </div>
 
-        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px">
-          <span style="font-size:16px;font-weight:700;letter-spacing:-0.3px">Quick start</span>
+        <!-- STRENGTH TAB -->
+        <div id="log-tab-strength">
+          <div class="card">
+            <div class="card-title">New workout</div>
+            <div class="form-group">
+              <label>Session name</label>
+              <input type="text" id="wname" placeholder="e.g. Push Day" autocomplete="off" />
+            </div>
+            <button class="btn btn-primary btn-full" onclick="beginWorkout()">Begin workout</button>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px">
+            <span style="font-size:16px;font-weight:700;letter-spacing:-0.3px">Quick start</span>
+          </div>
+          <div id="template-cards"></div>
         </div>
-        <div id="template-cards"></div>
+
+        <!-- CARDIO TAB -->
+        <div id="log-tab-cardio" style="display:none">
+          <div class="card">
+            <div class="card-title">Log cardio session</div>
+            <div class="form-group">
+              <label>Type</label>
+              <div class="cardio-type-grid" id="cardio-type-grid">
+                <div class="cardio-type-btn selected" onclick="selectCardioType(this,'Treadmill')"><div class="ct-icon">🏃</div><div class="ct-name">Treadmill</div></div>
+                <div class="cardio-type-btn" onclick="selectCardioType(this,'Rowing machine')"><div class="ct-icon">🚣</div><div class="ct-name">Rowing</div></div>
+                <div class="cardio-type-btn" onclick="selectCardioType(this,'Bike')"><div class="ct-icon">🚴</div><div class="ct-name">Bike</div></div>
+                <div class="cardio-type-btn" onclick="selectCardioType(this,'Assault bike')"><div class="ct-icon">💨</div><div class="ct-name">Assault bike</div></div>
+                <div class="cardio-type-btn" onclick="selectCardioType(this,'Ski erg')"><div class="ct-icon">⛷️</div><div class="ct-name">Ski erg</div></div>
+                <div class="cardio-type-btn" onclick="selectCardioType(this,'Stair stepper')"><div class="ct-icon">🪜</div><div class="ct-name">Stairs</div></div>
+                <div class="cardio-type-btn" onclick="selectCardioType(this,'Run — outdoor')"><div class="ct-icon">🌿</div><div class="ct-name">Outdoor run</div></div>
+                <div class="cardio-type-btn" onclick="selectCardioType(this,'Walk')"><div class="ct-icon">🚶</div><div class="ct-name">Walk</div></div>
+                <div class="cardio-type-btn" onclick="selectCardioType(this,'Other')"><div class="ct-icon">⚡</div><div class="ct-name">Other</div></div>
+              </div>
+            </div>
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:12px">
+              <div class="form-group" style="margin-bottom:0">
+                <label>Duration (minutes)</label>
+                <input type="number" id="cardio-duration" placeholder="30" inputmode="numeric" />
+              </div>
+              <div class="form-group" style="margin-bottom:0">
+                <label>Distance (km) <span style="color:var(--text-muted)">optional</span></label>
+                <input type="number" id="cardio-distance" placeholder="5.0" inputmode="decimal" step="0.1" />
+              </div>
+            </div>
+            <div class="form-group">
+              <label>Intensity zone</label>
+              <select id="cardio-zone">
+                <option value="1">Zone 1 — Recovery (very easy, full conversation)</option>
+                <option value="2" selected>Zone 2 — Aerobic base (comfortable, full sentences)</option>
+                <option value="3">Zone 3 — Tempo (moderately hard, few words)</option>
+                <option value="4">Zone 4 — Threshold (hard, barely speak)</option>
+                <option value="5">Zone 5 — Max effort (sprinting, speech impossible)</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Notes <span style="color:var(--text-muted)">optional</span></label>
+              <input type="text" id="cardio-notes" placeholder="e.g. Felt strong, increased pace at 20 min" autocomplete="off" />
+            </div>
+            <button class="btn btn-primary btn-full" onclick="saveCardioSession()">Save cardio session</button>
+          </div>
+        </div>
+
+        <!-- QUICK LOG TAB -->
+        <div id="log-tab-quick" style="display:none">
+          <div class="card">
+            <p style="font-size:14px;color:var(--text-mid);margin-bottom:14px;line-height:1.5">Log individual exercises without starting a full workout. Great for tracking a few key lifts or checking in on specific weights.</p>
+            <div class="form-group">
+              <label>Date</label>
+              <input type="date" id="quick-date" />
+            </div>
+            <button class="btn btn-ghost btn-full" onclick="openQuickPicker()">+ Add exercise to log</button>
+          </div>
+          <div id="quick-exercises-list"></div>
+          <div id="quick-save-btn" style="display:none;margin-top:4px">
+            <button class="btn btn-primary btn-full" style="padding:14px" onclick="saveQuickLog()">Save quick log</button>
+          </div>
+        </div>
       </div>
 
       <div id="active-section" style="display:none">
@@ -282,6 +414,21 @@ input:focus,select:focus,textarea:focus{border-color:var(--red);box-shadow:0 0 0
       <div class="pills" id="lib-pills"></div>
       <div class="card" style="padding:0;overflow:hidden">
         <div id="lib-list"></div>
+      </div>
+    </div>
+
+    <!-- PROGRAMMES -->
+    <div id="page-programmes" class="page">
+      <div id="prog-list-view">
+        <p style="font-size:13px;color:var(--text-muted);margin-bottom:14px;line-height:1.5">Choose a programme to follow. The app will track your current week and phase, and load the right session each time.</p>
+        <div id="active-prog-banner" style="display:none;margin-bottom:16px"></div>
+        <div id="programmes-grid"></div>
+      </div>
+      <div id="prog-detail-view" style="display:none">
+        <button onclick="backToProgList()" style="display:flex;align-items:center;gap:6px;background:none;border:none;color:var(--red);font-size:15px;font-weight:600;cursor:pointer;padding:0;margin-bottom:16px;font-family:inherit">
+          ‹ All programmes
+        </button>
+        <div id="prog-detail-content"></div>
       </div>
     </div>
 
@@ -345,6 +492,10 @@ input:focus,select:focus,textarea:focus{border-color:var(--red);box-shadow:0 0 0
     <button class="nav-item" id="nav-exercises" onclick="nav('exercises')">
       <span class="nav-icon">💪</span>
       <span>Exercises</span>
+    </button>
+    <button class="nav-item" id="nav-programmes" onclick="nav('programmes')">
+      <span class="nav-icon">📚</span>
+      <span>Programmes</span>
     </button>
     <button class="nav-item" id="nav-me" onclick="nav('me')">
       <span class="nav-icon">👤</span>
@@ -412,6 +563,20 @@ input:focus,select:focus,textarea:focus{border-color:var(--red);box-shadow:0 0 0
       </select>
     </div>
     <button class="btn btn-primary btn-full" onclick="saveNewEx()">Add exercise</button>
+  </div>
+</div>
+
+<!-- QUICK PICKER MODAL -->
+<div class="overlay" id="quick-picker-modal">
+  <div class="modal">
+    <div class="modal-handle"></div>
+    <div class="modal-title">Add to quick log</div>
+    <div class="search-wrap">
+      <span class="search-icon">🔍</span>
+      <input class="search-input" type="text" placeholder="Search exercises..." oninput="filterQuickPicker(this.value)" id="qpicker-search" autocomplete="off" />
+    </div>
+    <div class="pills" id="qpicker-pills"></div>
+    <div id="qpicker-list"></div>
   </div>
 </div>
 
@@ -484,6 +649,13 @@ var S = {
   timerSecs: 0,
   libMuscle: 'All',
   pickerMuscle: 'All',
+  cardioSessions: [],
+  quickLogs: [],
+  quickExercises: [],
+  selectedCardioType: 'Treadmill',
+  qpickerMuscle: 'All',
+  activeProg: null,
+  progHistory: [],
 };
 
 // ── STORAGE ───────────────────────────────────────────────────────────────
@@ -517,6 +689,7 @@ function nav(id) {
   if (id==='history') renderHistory();
   if (id==='exercises') renderLib();
   if (id==='me') renderProfile();
+  if (id==='programmes') renderProgrammesPage();
 }
 
 // ── HELPERS ───────────────────────────────────────────────────────────────
@@ -534,6 +707,13 @@ function renderDash() {
   document.getElementById('m-week').textContent = thisWeek.length;
   var sets = ws.reduce(function(a,w){ return a+w.exercises.reduce(function(b,e){ return b+e.sets.length; },0); },0);
   document.getElementById('m-sets').textContent = sets;
+  // Cardio metrics
+  var cardioTotal = S.cardioSessions.length;
+  var cardioMin = S.cardioSessions.reduce(function(a,c){ return a + c.duration; }, 0);
+  var cardioKm  = S.cardioSessions.reduce(function(a,c){ return a + (c.distance||0); }, 0);
+  document.getElementById('m-cardio-total').textContent = cardioTotal;
+  document.getElementById('m-cardio-min').textContent = cardioMin;
+  document.getElementById('m-cardio-km').textContent = cardioKm.toFixed(1);
 
   // streak
   var streak = calcStreak();
@@ -872,9 +1052,1280 @@ function checkInstall(){
 })();
 // ── INIT ──────────────────────────────────────────────────────────────────
 hydrate();
+loadProgState();
+loadCardioState();
 renderDash();
 renderTemplates();
 checkInstall();
+
+// ── PROGRAMMES DATA ───────────────────────────────────────────────────────
+// ── ALL HUSTLE CULVERDEN PROGRAMMES ──────────────────────────────────────────
+var PROGRAMMES = [
+
+  // ── BEGINNER ──────────────────────────────────────────────────────────────
+  {
+    id: 'beginner',
+    name: 'Beginner Training Programme',
+    icon: '🌱',
+    level: 'Beginner',
+    duration: '4 weeks',
+    daysPerWeek: 3,
+    color: '#1B6B3A',
+    overview: 'Your first structured gym programme. Full body training 3 days per week, designed to teach fundamental movement patterns and build the strength base everything else rests on. Follow the exercises in order, rest 90 seconds between sets, and focus on technique over weight.',
+    phases: [
+      {
+        name: 'Foundation',
+        weeks: [1,2,3,4],
+        note: 'Week 4 is a deload — reduce all weights by 20% and drop 1 set per exercise.',
+        sessions: [
+          {
+            name: 'Session A — Full body',
+            exercises: [
+              {name:'Barbell or goblet squat', sets:3, reps:'12–15', rest:'90s', note:'Full depth. Knees track toes. Squeeze glutes at top.'},
+              {name:'Romanian deadlift', sets:3, reps:'12', rest:'90s', note:'3-sec lower. Feel hamstrings stretch. Hinge from the hip.'},
+              {name:'Dumbbell bench press', sets:3, reps:'12', rest:'90s', note:'3-sec lower. Full range. Elbows at 45°.'},
+              {name:'Dumbbell row', sets:3, reps:'12 each', rest:'75s', note:'Pull elbow back. Squeeze shoulder blade. Hold 1 sec at top.'},
+              {name:'Dumbbell shoulder press', sets:3, reps:'12', rest:'75s', note:'Full overhead extension. No excessive back arch.'},
+              {name:'Plank', sets:3, reps:'30 sec', rest:'60s', note:'Elbows under shoulders. Squeeze glutes. Breathe steadily.'},
+            ]
+          },
+          {
+            name: 'Session B — Full body',
+            exercises: [
+              {name:'Leg press', sets:3, reps:'15', rest:'90s', note:'Feet shoulder-width. Push through heels. Full range.'},
+              {name:'Hip thrust (bodyweight or barbell)', sets:3, reps:'15', rest:'75s', note:'Shoulders on bench. Squeeze glutes hard at the top.'},
+              {name:'Barbell or dumbbell row', sets:3, reps:'12', rest:'90s', note:'Hinge forward. Pull to lower chest. Control the lower.'},
+              {name:'Dumbbell bench press', sets:3, reps:'12', rest:'90s', note:'Controlled movement. Feel the chest working.'},
+              {name:'Bicep curl', sets:3, reps:'12', rest:'60s', note:'Elbows pinned to sides. Slow 3-sec lower.'},
+              {name:'Tricep pushdown', sets:3, reps:'12', rest:'60s', note:'Elbows tucked. Extend fully. Feel the tricep.'},
+            ]
+          },
+          {
+            name: 'Session C — Full body',
+            exercises: [
+              {name:'Goblet squat', sets:3, reps:'15', rest:'90s', note:'KB or DB at chest. Sit back and down. Upright torso.'},
+              {name:'Single-leg Romanian deadlift', sets:3, reps:'10 each', rest:'90s', note:'Bodyweight or light DB. Balance and posterior chain.'},
+              {name:'Lat pulldown', sets:3, reps:'12', rest:'90s', note:'Drive elbows down and back. Full hang at top.'},
+              {name:'Push-up', sets:3, reps:'10–15', rest:'75s', note:'Chest to floor. Full lockout at top. Scale on knees if needed.'},
+              {name:'Single-leg calf raise', sets:3, reps:'15 each', rest:'60s', note:'Slow 3-sec lower. Full range. Feel the stretch.'},
+              {name:'Dead bug', sets:3, reps:'8 each', rest:'60s', note:'Lower back stays flat. Opposite arm and leg extend slowly.'},
+            ]
+          }
+        ]
+      }
+    ]
+  },
+
+  // ── INTERMEDIATE ──────────────────────────────────────────────────────────
+  {
+    id: 'intermediate',
+    name: 'Intermediate Training Programme',
+    icon: '📈',
+    level: 'Intermediate',
+    duration: '8 weeks',
+    daysPerWeek: 4,
+    color: '#1A4F7A',
+    overview: 'An 8-week push/pull/legs split for members with 6 months to 2 years of consistent training. Uses RPE-based loading — your working weight should feel like 7–8/10 difficulty on most sets. Progressive overload is built in: add weight when you can complete the top of the rep range with good form.',
+    phases: [
+      {
+        name: 'Phase 1 — Accumulation',
+        weeks: [1,2],
+        note: 'Focus on establishing your working weights. RPE 7/10. Technique first.',
+        sessions: [
+          {
+            name: 'Push — Chest, shoulders, triceps',
+            exercises: [
+              {name:'Barbell bench press', sets:4, reps:'8–10', rest:'120s', note:'3-sec lower. Explosive press. RPE 7–8.'},
+              {name:'Dumbbell shoulder press', sets:3, reps:'10–12', rest:'90s', note:'Full overhead lockout. No leg drive.'},
+              {name:'Incline dumbbell press', sets:3, reps:'10–12', rest:'90s', note:'30–45° incline. Upper chest focus.'},
+              {name:'Dumbbell lateral raise', sets:3, reps:'15', rest:'60s', note:'Slight bend in elbow. Lead with elbows.'},
+              {name:'Tricep pushdown', sets:3, reps:'12–15', rest:'60s', note:'Elbows tucked. Full extension each rep.'},
+              {name:'Overhead tricep extension', sets:3, reps:'12', rest:'60s', note:'Keep elbows pointing forward. Full range.'},
+            ]
+          },
+          {
+            name: 'Pull — Back, biceps, rear delts',
+            exercises: [
+              {name:'Barbell or dumbbell row', sets:4, reps:'8–10', rest:'120s', note:'Pull to lower chest. Squeeze at top. RPE 7–8.'},
+              {name:'Lat pulldown', sets:3, reps:'10–12', rest:'90s', note:'Full hang. Drive elbows down and back.'},
+              {name:'Seated cable row', sets:3, reps:'12', rest:'90s', note:'Neutral grip. Retract shoulder blades fully.'},
+              {name:'Face pull', sets:3, reps:'15', rest:'60s', note:'Pull to face. Thumbs back. External rotation.'},
+              {name:'Bicep curl', sets:3, reps:'12', rest:'60s', note:'Slow 3-sec lower. No swinging.'},
+              {name:'Hammer curl', sets:3, reps:'12', rest:'60s', note:'Neutral grip. Targets brachialis.'},
+            ]
+          },
+          {
+            name: 'Legs — Quads, hamstrings, glutes',
+            exercises: [
+              {name:'Barbell back squat', sets:4, reps:'8–10', rest:'180s', note:'Full depth. Drive knees out. Explosive up. RPE 7–8.'},
+              {name:'Romanian deadlift', sets:4, reps:'10', rest:'120s', note:'3-sec lower. Feel hamstrings and glutes load.'},
+              {name:'Leg press', sets:3, reps:'12–15', rest:'90s', note:'Feet shoulder-width. Push through heels. Full range.'},
+              {name:'Seated leg curl', sets:3, reps:'12–15', rest:'75s', note:'Slow 3-sec eccentric. Full ROM.'},
+              {name:'Bulgarian split squat', sets:3, reps:'10 each', rest:'90s', note:'Lean slightly forward for glute emphasis.'},
+              {name:'Single-leg calf raise', sets:4, reps:'15 each', rest:'60s', note:'Slow 3-sec lower. Pause at bottom.'},
+            ]
+          },
+          {
+            name: 'Upper body — Strength + volume',
+            exercises: [
+              {name:'Overhead press', sets:4, reps:'6–8', rest:'120s', note:'Strict press. No leg drive. Heavy compound.'},
+              {name:'Weighted pull-up or lat pulldown', sets:4, reps:'6–8', rest:'120s', note:'Full hang. Chin clears bar. RPE 8.'},
+              {name:'Dumbbell bench press', sets:3, reps:'10–12', rest:'90s', note:'3-sec lower. Full range.'},
+              {name:'Dumbbell row', sets:3, reps:'10–12 each', rest:'90s', note:'Heavy. Elbow drives back. Hold 1 sec.'},
+              {name:'Dumbbell lateral raise', sets:3, reps:'15', rest:'60s', note:'Controlled. Slight forward lean.'},
+              {name:'Plank', sets:3, reps:'45 sec', rest:'60s', note:'Squeeze glutes. Brace core hard.'},
+            ]
+          }
+        ]
+      },
+      {
+        name: 'Phase 2 — Intensification',
+        weeks: [3,4,5,6],
+        note: 'Increase weights by 5–10% from Phase 1. RPE 8/10. Week 6 is a deload — reduce volume 40%, weights 20%.',
+        sessions: [
+          {
+            name: 'Push — Heavy',
+            exercises: [
+              {name:'Barbell bench press', sets:5, reps:'6–8', rest:'180s', note:'Heavier than Phase 1. RPE 8. 3-sec lower.'},
+              {name:'Overhead press', sets:4, reps:'8', rest:'120s', note:'Strict. Build load from Phase 1.'},
+              {name:'Incline dumbbell press', sets:3, reps:'10', rest:'90s', note:'Increase weight from Phase 1.'},
+              {name:'Cable lateral raise', sets:3, reps:'15', rest:'60s', note:'Cable keeps constant tension. Slow and controlled.'},
+              {name:'Skull crusher', sets:3, reps:'10–12', rest:'75s', note:'Lower slowly. Elbows stay pointed at ceiling.'},
+              {name:'Tricep pushdown', sets:3, reps:'15', rest:'60s', note:'Pump set to finish. Light and controlled.'},
+            ]
+          },
+          {
+            name: 'Pull — Heavy',
+            exercises: [
+              {name:'Weighted pull-up', sets:4, reps:'6', rest:'180s', note:'Add weight via belt. Full hang. Slow lower.'},
+              {name:'Barbell row', sets:4, reps:'8', rest:'120s', note:'Heavy. Hinge to 45°. Pull to lower chest.'},
+              {name:'Lat pulldown', sets:3, reps:'10', rest:'90s', note:'Increase weight from Phase 1.'},
+              {name:'Seated cable row', sets:3, reps:'12', rest:'75s', note:'Full retraction. 1-sec hold at peak.'},
+              {name:'Incline dumbbell curl', sets:3, reps:'12', rest:'60s', note:'Full stretch at bottom. Long head emphasis.'},
+              {name:'Face pull', sets:3, reps:'20', rest:'60s', note:'High reps. Shoulder health. External rotation.'},
+            ]
+          },
+          {
+            name: 'Legs — Heavy',
+            exercises: [
+              {name:'Barbell back squat', sets:5, reps:'6–8', rest:'180s', note:'Heavier than Phase 1. RPE 8–9. Perfect form.'},
+              {name:'Romanian deadlift', sets:4, reps:'8', rest:'120s', note:'Increase load. 4-sec eccentric.'},
+              {name:'Hack squat or leg press', sets:3, reps:'12', rest:'90s', note:'Quad emphasis. Full range. Heavy.'},
+              {name:'Nordic hamstring curl', sets:3, reps:'5–6', rest:'120s', note:'5-sec eccentric. Hamstring strength and protection.'},
+              {name:'Hip thrust', sets:3, reps:'12', rest:'75s', note:'Heavy. 2-sec pause at top. Glute squeeze.'},
+              {name:'Seated calf raise', sets:4, reps:'15', rest:'60s', note:'Soleus target. Slow and full range.'},
+            ]
+          },
+          {
+            name: 'Upper body — Power',
+            exercises: [
+              {name:'Barbell bench press', sets:3, reps:'5', rest:'180s', note:'Work up to heavy 5. Explosive intent.'},
+              {name:'Barbell row', sets:3, reps:'5', rest:'180s', note:'Heavy 5s. Maximum pulling strength.'},
+              {name:'Overhead press', sets:3, reps:'8', rest:'120s', note:'Heavy but controlled. Strict form.'},
+              {name:'Weighted pull-up', sets:3, reps:'6', rest:'120s', note:'Add load. Slow 3-sec lower.'},
+              {name:'Dumbbell lateral raise', sets:4, reps:'15', rest:'60s', note:'Higher volume. Shoulder width and health.'},
+              {name:'Ab wheel rollout', sets:3, reps:'10', rest:'75s', note:'From knees. Core stays completely braced.'},
+            ]
+          }
+        ]
+      },
+      {
+        name: 'Phase 3 — Peak',
+        weeks: [7,8],
+        note: 'Maximum loads across all sessions. Go for personal records on main lifts. Week 8 is a deload before moving to the next programme.',
+        sessions: [
+          {
+            name: 'Push — Peak',
+            exercises: [
+              {name:'Barbell bench press', sets:5, reps:'5', rest:'180s', note:'Work up to 5RM. This is your benchmark.'},
+              {name:'Overhead press', sets:4, reps:'6', rest:'120s', note:'Heavy. Full lockout. No leg drive.'},
+              {name:'Incline dumbbell press', sets:3, reps:'10', rest:'90s', note:'Increase from Phase 2.'},
+              {name:'Cable lateral raise', sets:4, reps:'15', rest:'60s', note:'Superset with face pull for time efficiency.'},
+              {name:'Tricep pushdown (drop set)', sets:3, reps:'10+DS', rest:'90s', note:'Drop set on final set. Work to failure.'},
+            ]
+          },
+          {
+            name: 'Pull — Peak',
+            exercises: [
+              {name:'Weighted pull-up', sets:5, reps:'5', rest:'180s', note:'Maximum load. Benchmark for the phase.'},
+              {name:'Barbell row', sets:4, reps:'6', rest:'120s', note:'Heavy. Controlled. RPE 9.'},
+              {name:'Lat pulldown', sets:3, reps:'10', rest:'90s', note:'Drop set on final set.'},
+              {name:'Seated cable row', sets:3, reps:'12', rest:'75s', note:'Full range. Heavy weight.'},
+              {name:'Bicep curl (slow eccentric)', sets:3, reps:'10', rest:'75s', note:'4-sec lower. Maximum tension.'},
+            ]
+          },
+          {
+            name: 'Legs — Peak',
+            exercises: [
+              {name:'Barbell back squat', sets:5, reps:'5', rest:'180s', note:'5RM attempt. This is your benchmark.'},
+              {name:'Romanian deadlift', sets:4, reps:'8', rest:'120s', note:'Heaviest of the programme. Controlled.'},
+              {name:'Leg press (drop set)', sets:3, reps:'10+DS', rest:'90s', note:'Drop set on final set only.'},
+              {name:'Nordic hamstring curl', sets:4, reps:'6', rest:'120s', note:'5-sec eccentric. Maximum demand.'},
+              {name:'Hip thrust (heavy)', sets:4, reps:'10', rest:'90s', note:'Peak load. 2-sec pause at top.'},
+            ]
+          },
+          {
+            name: 'Upper body — Peak',
+            exercises: [
+              {name:'Barbell bench press', sets:3, reps:'5', rest:'180s', note:'Near max effort. Explosive.'},
+              {name:'Weighted pull-up', sets:3, reps:'5', rest:'180s', note:'Maximum load for 5 clean reps.'},
+              {name:'Overhead press', sets:3, reps:'6', rest:'120s', note:'Heavy strict press.'},
+              {name:'Barbell row', sets:3, reps:'6', rest:'120s', note:'Heavy. Pull to lower chest.'},
+              {name:'Face pull', sets:4, reps:'20', rest:'60s', note:'Shoulder health maintenance. High reps.'},
+            ]
+          }
+        ]
+      }
+    ]
+  },
+
+  // ── ADVANCED ──────────────────────────────────────────────────────────────
+  {
+    id: 'advanced',
+    name: 'Advanced Training Programme',
+    icon: '🏆',
+    level: 'Advanced',
+    duration: '12 weeks',
+    daysPerWeek: 4,
+    color: '#512E70',
+    overview: 'A fully periodised 12-week programme for experienced lifters (2+ years consistent training). Three phases: Accumulation (volume), Intensification (load), and Peaking (max strength). Includes a deload in week 4 and week 8. Track every session — progressive overload is precise at this level.',
+    phases: [
+      {
+        name: 'Phase 1 — Accumulation (Weeks 1–4)',
+        weeks: [1,2,3,4],
+        note: 'High volume, moderate intensity. RPE 7–8. Build work capacity. Week 4 = deload (–40% volume, –20% weight).',
+        sessions: [
+          {
+            name: 'Lower A — Squat focus',
+            exercises: [
+              {name:'Barbell back squat', sets:5, reps:'8', rest:'180s', note:'RPE 7. Controlled. Volume is the goal this phase.'},
+              {name:'Romanian deadlift', sets:4, reps:'10', rest:'120s', note:'4-sec eccentric. Feel hamstrings fully.'},
+              {name:'Bulgarian split squat', sets:4, reps:'10 each', rest:'90s', note:'Heavy DBs. Lean forward for glute emphasis.'},
+              {name:'Leg press', sets:3, reps:'15', rest:'90s', note:'High foot placement. Glute and hamstring emphasis.'},
+              {name:'Seated leg curl', sets:4, reps:'12', rest:'75s', note:'3-sec eccentric. Full range.'},
+              {name:'Standing calf raise', sets:4, reps:'15', rest:'60s', note:'Slow 3-sec lower. Full range.'},
+            ]
+          },
+          {
+            name: 'Upper A — Horizontal push/pull',
+            exercises: [
+              {name:'Barbell bench press', sets:5, reps:'8', rest:'180s', note:'RPE 7. Volume block. 3-sec eccentric.'},
+              {name:'Barbell row', sets:5, reps:'8', rest:'180s', note:'Hinge to 45°. Pull to lower chest. RPE 7.'},
+              {name:'Incline dumbbell press', sets:4, reps:'10', rest:'90s', note:'Upper chest. Controlled.'},
+              {name:'Seated cable row', sets:4, reps:'12', rest:'90s', note:'Full retraction. Pause at peak.'},
+              {name:'Dumbbell lateral raise', sets:4, reps:'15', rest:'60s', note:'Lead with elbows. Slow and deliberate.'},
+              {name:'Skull crusher', sets:3, reps:'12', rest:'75s', note:'Elbows point at ceiling throughout.'},
+              {name:'Bicep curl', sets:3, reps:'12', rest:'60s', note:'Supinate fully at top. Slow lower.'},
+            ]
+          },
+          {
+            name: 'Lower B — Hinge focus',
+            exercises: [
+              {name:'Conventional deadlift', sets:5, reps:'5', rest:'180s', note:'RPE 8. This is the strength anchor. Perfect form.'},
+              {name:'Hip thrust', sets:4, reps:'12', rest:'90s', note:'Heavy. 2-sec pause at peak. Glute squeeze.'},
+              {name:'Hack squat or leg press', sets:4, reps:'12', rest:'90s', note:'Quad emphasis. Full range. Heavy.'},
+              {name:'Nordic hamstring curl', sets:4, reps:'5', rest:'120s', note:'5-sec eccentric. Best hamstring protection exercise.'},
+              {name:'Cable pull-through', sets:3, reps:'15', rest:'75s', note:'Hinge pattern. Drive hips to full extension.'},
+              {name:'Seated calf raise', sets:4, reps:'15', rest:'60s', note:'Soleus target. Slow and full.'},
+            ]
+          },
+          {
+            name: 'Upper B — Vertical push/pull',
+            exercises: [
+              {name:'Overhead press', sets:5, reps:'8', rest:'180s', note:'Strict. No leg drive. RPE 7. Volume block.'},
+              {name:'Weighted pull-up', sets:5, reps:'6', rest:'180s', note:'Add load. Full hang. Slow 3-sec lower.'},
+              {name:'Dumbbell shoulder press', sets:3, reps:'12', rest:'90s', note:'Lighter. Higher reps. Shoulder volume.'},
+              {name:'Lat pulldown', sets:3, reps:'12', rest:'90s', note:'Different grip. Supinate to hit biceps more.'},
+              {name:'Face pull', sets:4, reps:'20', rest:'60s', note:'Shoulder health. External rotation every rep.'},
+              {name:'Ab wheel rollout', sets:4, reps:'10', rest:'75s', note:'Full extension. Lower back stays neutral.'},
+              {name:'Pallof press', sets:3, reps:'12 each', rest:'60s', note:'Anti-rotation. Core stability.'},
+            ]
+          }
+        ]
+      },
+      {
+        name: 'Phase 2 — Intensification (Weeks 5–8)',
+        weeks: [5,6,7,8],
+        note: 'Load increases 10–20% from Phase 1. Volume reduces slightly. RPE 8–9. Week 8 = deload before peaking.',
+        sessions: [
+          {
+            name: 'Lower A — Heavy squat',
+            exercises: [
+              {name:'Barbell back squat', sets:5, reps:'5', rest:'180s', note:'RPE 8–9. Heavier than Phase 1. Work up to tough 5.'},
+              {name:'Romanian deadlift', sets:4, reps:'8', rest:'120s', note:'Increase load. 4-sec eccentric maintained.'},
+              {name:'Bulgarian split squat', sets:3, reps:'8 each', rest:'90s', note:'Heavier DBs. Same technique.'},
+              {name:'Leg press', sets:3, reps:'12', rest:'90s', note:'Heavier. Higher foot placement.'},
+              {name:'Seated leg curl (slow eccentric)', sets:4, reps:'10', rest:'75s', note:'4-sec lower. Maximum hamstring tension.'},
+            ]
+          },
+          {
+            name: 'Upper A — Heavy horizontal',
+            exercises: [
+              {name:'Barbell bench press', sets:5, reps:'5', rest:'180s', note:'RPE 8–9. Increase from Phase 1.'},
+              {name:'Barbell row', sets:5, reps:'5', rest:'180s', note:'Heavy. Controlled. Pull to lower chest.'},
+              {name:'Incline dumbbell press', sets:3, reps:'8', rest:'90s', note:'Heavier. Fewer reps.'},
+              {name:'Cable row', sets:3, reps:'10', rest:'90s', note:'Heavier. Full retraction.'},
+              {name:'Lateral raise', sets:4, reps:'15', rest:'60s', note:'Maintain volume for shoulder health.'},
+              {name:'Tricep pushdown (drop set)', sets:3, reps:'10+DS', rest:'90s', note:'Drop set on final set only.'},
+            ]
+          },
+          {
+            name: 'Lower B — Heavy deadlift',
+            exercises: [
+              {name:'Conventional deadlift', sets:5, reps:'3', rest:'180s', note:'Heavy 3s. RPE 9. This is the peak of the cycle.'},
+              {name:'Hip thrust (pause rep)', sets:4, reps:'10', rest:'90s', note:'3-sec pause at top. Maximum glute tension.'},
+              {name:'Hack squat', sets:3, reps:'10', rest:'90s', note:'Heavier than Phase 1. Quad emphasis.'},
+              {name:'Nordic hamstring curl', sets:4, reps:'6', rest:'120s', note:'Heavier resistance or slower eccentric.'},
+              {name:'Single-leg RDL', sets:3, reps:'10 each', rest:'90s', note:'Balance and posterior chain. Heavy DB.'},
+            ]
+          },
+          {
+            name: 'Upper B — Heavy vertical',
+            exercises: [
+              {name:'Overhead press', sets:5, reps:'5', rest:'180s', note:'Heavy. RPE 8–9. Work up to tough 5.'},
+              {name:'Weighted pull-up', sets:5, reps:'5', rest:'180s', note:'Maximum load for 5 reps.'},
+              {name:'Seated dumbbell press', sets:3, reps:'10', rest:'90s', note:'Heavier. Strict form.'},
+              {name:'Lat pulldown', sets:3, reps:'10', rest:'90s', note:'Heavier. Full range.'},
+              {name:'Face pull', sets:4, reps:'20', rest:'60s', note:'Maintain for shoulder health. Never skip.'},
+              {name:'Ab wheel rollout', sets:4, reps:'12', rest:'75s', note:'Increase reps from Phase 1.'},
+            ]
+          }
+        ]
+      },
+      {
+        name: 'Phase 3 — Peaking (Weeks 9–12)',
+        weeks: [9,10,11,12],
+        note: 'Maximum intensity. Personal record attempts in weeks 10–11. Week 11 is a deload. Week 12 = test week — attempt new maxes.',
+        sessions: [
+          {
+            name: 'Lower A — Squat peak',
+            exercises: [
+              {name:'Barbell back squat', sets:4, reps:'3', rest:'180s', note:'Work up to near-max 3. Week 11 = attempt 1RM.'},
+              {name:'Romanian deadlift', sets:3, reps:'6', rest:'120s', note:'Heavy but controlled. Maintain technique.'},
+              {name:'Leg press', sets:3, reps:'10', rest:'90s', note:'Accessory. Heavy but manageable.'},
+              {name:'Seated leg curl', sets:3, reps:'10', rest:'75s', note:'Maintain strength. Controlled eccentric.'},
+            ]
+          },
+          {
+            name: 'Upper A — Bench peak',
+            exercises: [
+              {name:'Barbell bench press', sets:4, reps:'3', rest:'180s', note:'Work up to near-max 3. Explosive intent.'},
+              {name:'Barbell row', sets:4, reps:'5', rest:'120s', note:'Heavy. Balances bench stimulus.'},
+              {name:'Incline dumbbell press', sets:3, reps:'8', rest:'90s', note:'Accessory volume. Chest health.'},
+              {name:'Face pull', sets:4, reps:'20', rest:'60s', note:'Shoulder health. Never skip during heavy pressing.'},
+            ]
+          },
+          {
+            name: 'Lower B — Deadlift peak',
+            exercises: [
+              {name:'Conventional deadlift', sets:4, reps:'2', rest:'180s', note:'Work up to near-max 2. Week 12 = attempt 1RM.'},
+              {name:'Hip thrust', sets:3, reps:'10', rest:'90s', note:'Heavy. Glute strength supports deadlift.'},
+              {name:'Nordic hamstring curl', sets:3, reps:'6', rest:'120s', note:'Injury prevention maintained through peak.'},
+            ]
+          },
+          {
+            name: 'Upper B — Press peak',
+            exercises: [
+              {name:'Overhead press', sets:4, reps:'3', rest:'180s', note:'Work up to near-max 3. Strict form throughout.'},
+              {name:'Weighted pull-up', sets:4, reps:'4', rest:'180s', note:'Maximum load. Full range.'},
+              {name:'Dumbbell press', sets:3, reps:'8', rest:'90s', note:'Accessory. Shoulder health.'},
+              {name:'Lat pulldown', sets:3, reps:'10', rest:'90s', note:'Accessory pulling volume.'},
+            ]
+          }
+        ]
+      }
+    ]
+  },
+
+  // ── FUNCTIONAL FITNESS ────────────────────────────────────────────────────
+  {
+    id: 'functional',
+    name: 'Functional Fitness Plan',
+    icon: '⚡',
+    level: 'All levels',
+    duration: '12 weeks',
+    daysPerWeek: 4,
+    color: '#A04000',
+    overview: 'A 12-week programme built around the 6 fundamental movement patterns: squat, hinge, push, pull, carry, and rotate. Every exercise has a bodyweight version and a weighted/machine alternative so the programme scales to any level. Sessions include finishers (EMOM, AMRAP, Tabata) in Phase 2 and 3.',
+    phases: [
+      {
+        name: 'Phase 1 — Movement Mastery (Weeks 1–4)',
+        weeks: [1,2,3,4],
+        note: 'Learn the patterns. Moderate weight. Focus entirely on technique and mind-muscle connection.',
+        sessions: [
+          {
+            name: 'Session A — Squat + Push',
+            exercises: [
+              {name:'Goblet squat or barbell squat', sets:4, reps:'10–12', rest:'90s', note:'Bodyweight option: air squat. Full depth. Tall torso.'},
+              {name:'Push-up or dumbbell bench press', sets:4, reps:'10–12', rest:'90s', note:'Bodyweight: push-up. Weighted: DB bench. 3-sec lower.'},
+              {name:'Bulgarian split squat', sets:3, reps:'10 each', rest:'90s', note:'Bodyweight or loaded. Front glute works hard.'},
+              {name:'Dumbbell shoulder press', sets:3, reps:'12', rest:'75s', note:'Full overhead lockout. No arch.'},
+              {name:'Lateral band walk', sets:3, reps:'12 each', rest:'60s', note:'Band above knees. Feel the outer glute burn.'},
+            ]
+          },
+          {
+            name: 'Session B — Hinge + Pull',
+            exercises: [
+              {name:'Romanian deadlift or good morning', sets:4, reps:'10', rest:'90s', note:'Bodyweight: good morning. Loaded: RDL. Hinge from hip.'},
+              {name:'Dumbbell row or band row', sets:4, reps:'12 each', rest:'90s', note:'Bodyweight: TRX row. Pull elbow straight back.'},
+              {name:'Hip thrust or glute bridge', sets:3, reps:'15', rest:'75s', note:'Bodyweight glute bridge or loaded hip thrust.'},
+              {name:'Lat pulldown or band pulldown', sets:3, reps:'12', rest:'90s', note:'Drive elbows down. Feel the lats working.'},
+              {name:'Face pull or band pull-apart', sets:3, reps:'15', rest:'60s', note:'Rear delt and external rotation. Essential for shoulder health.'},
+            ]
+          },
+          {
+            name: 'Session C — Carry + Rotate',
+            exercises: [
+              {name:'Farmers carry', sets:4, reps:'30m', rest:'90s', note:'Bodyweight: suitcase hold. Heavy DBs: walk tall.'},
+              {name:'Pallof press', sets:3, reps:'12 each', rest:'75s', note:'Anti-rotation. Resist the pull. Stay square.'},
+              {name:'Single-arm DB row', sets:3, reps:'12 each', rest:'75s', note:'Rotate slightly at top. Core rotational component.'},
+              {name:'Kettlebell swing or hip hinge', sets:4, reps:'15', rest:'90s', note:'Bodyweight: hip hinge drill. Loaded: KB swing. Explosive hips.'},
+              {name:'Dead bug', sets:3, reps:'8 each', rest:'60s', note:'Opposite arm/leg. Lower back stays completely flat.'},
+              {name:'Side plank', sets:3, reps:'30 sec each', rest:'60s', note:'Hips high. Straight line from head to feet.'},
+            ]
+          },
+          {
+            name: 'Session D — Full body',
+            exercises: [
+              {name:'Trap bar deadlift or conventional DL', sets:4, reps:'8', rest:'120s', note:'Full body strength. Drive floor away explosively.'},
+              {name:'Push-up to down dog', sets:3, reps:'10', rest:'75s', note:'Push-up then shift to down dog. Shoulder mobility.'},
+              {name:'Single-leg RDL', sets:3, reps:'10 each', rest:'90s', note:'Balance and posterior chain. Light load or bodyweight.'},
+              {name:'Ring row or inverted row', sets:3, reps:'12', rest:'75s', note:'Bodyweight horizontal pull. Squeeze shoulder blades.'},
+              {name:'Goblet squat to press', sets:3, reps:'10', rest:'75s', note:'Squat, then press at top. Full range compound.'},
+              {name:'Plank shoulder tap', sets:3, reps:'12 each', rest:'60s', note:'Anti-rotation. Hips stay square. Controlled.'},
+            ]
+          }
+        ]
+      },
+      {
+        name: 'Phase 2 — Load + Conditioning (Weeks 5–8)',
+        weeks: [5,6,7,8],
+        note: 'Increase loads 10–20%. Add finishers at the end of each session. Week 8 = deload.',
+        sessions: [
+          {
+            name: 'Session A — Squat + Push + Finisher',
+            exercises: [
+              {name:'Barbell back squat', sets:4, reps:'8', rest:'120s', note:'Heavier than Phase 1. RPE 7–8.'},
+              {name:'Barbell or dumbbell bench press', sets:4, reps:'8', rest:'120s', note:'Increase weight. 3-sec lower.'},
+              {name:'Bulgarian split squat (heavy)', sets:3, reps:'8 each', rest:'90s', note:'Increase DB weight from Phase 1.'},
+              {name:'Dumbbell shoulder press', sets:3, reps:'10', rest:'75s', note:'Heavier. Strict form maintained.'},
+              {name:'FINISHER — EMOM 8 min', sets:1, reps:'8 min', rest:'—', note:'Every minute: 10 goblet squats + 5 push-ups. Rest remainder of minute.'},
+            ]
+          },
+          {
+            name: 'Session B — Hinge + Pull + Finisher',
+            exercises: [
+              {name:'Conventional deadlift', sets:4, reps:'6', rest:'120s', note:'Heavier loads. Drive floor away. Squeeze glutes at lockout.'},
+              {name:'Barbell or dumbbell row', sets:4, reps:'8', rest:'120s', note:'Heavy pulling. Full retraction at top.'},
+              {name:'Hip thrust (heavy)', sets:3, reps:'12', rest:'90s', note:'Increase load significantly from Phase 1.'},
+              {name:'Weighted pull-up or lat pulldown', sets:3, reps:'8', rest:'90s', note:'Add load or increase weight.'},
+              {name:'FINISHER — AMRAP 5 min', sets:1, reps:'5 min', rest:'—', note:'As many rounds as possible: 5 KB swings + 5 ring rows + 5 jump squats.'},
+            ]
+          },
+          {
+            name: 'Session C — Carry + Rotate + Finisher',
+            exercises: [
+              {name:'Heavy farmers carry', sets:4, reps:'40m', rest:'90s', note:'Heavier DBs. Walk with purpose. No tilting.'},
+              {name:'Landmine rotation or cable rotation', sets:3, reps:'12 each', rest:'75s', note:'Rotational power. Drive from the hips.'},
+              {name:'Renegade row', sets:3, reps:'8 each', rest:'90s', note:'Plank + row. Anti-rotation under load.'},
+              {name:'Kettlebell swing (heavy)', sets:4, reps:'15', rest:'90s', note:'Hip snap. Explosive. Bell floats at top.'},
+              {name:'FINISHER — Tabata 4 min', sets:1, reps:'4 min', rest:'—', note:'20 sec on / 10 sec off × 8 rounds. Choose: burpees, mountain climbers, or KB swings.'},
+            ]
+          },
+          {
+            name: 'Session D — Full body strength',
+            exercises: [
+              {name:'Trap bar deadlift (heavy)', sets:5, reps:'5', rest:'180s', note:'Maximum full body strength. RPE 8–9.'},
+              {name:'Overhead press', sets:4, reps:'8', rest:'120s', note:'Strict. Heavy compound upper body.'},
+              {name:'Weighted pull-up', sets:4, reps:'6', rest:'120s', note:'Add load. Slow eccentric.'},
+              {name:'Front rack lunge', sets:3, reps:'10 each', rest:'90s', note:'KB or DB at shoulders. Tall torso. Glute emphasis.'},
+              {name:'FINISHER — Ladder', sets:1, reps:'ladder', rest:'—', note:'1-2-3-4-5 reps of: pull-up + dip (or push-up). Rest 30 sec between rungs.'},
+            ]
+          }
+        ]
+      },
+      {
+        name: 'Phase 3 — Peak (Weeks 9–12)',
+        weeks: [9,10,11,12],
+        note: 'Maximum loads. Complex finishers. Week 11 deload. Week 12 benchmark testing — retest Phase 1 weights to measure improvement.',
+        sessions: [
+          {
+            name: 'Session A — Squat + Push (Peak)',
+            exercises: [
+              {name:'Barbell back squat', sets:5, reps:'5', rest:'180s', note:'Near-maximum load. RPE 9.'},
+              {name:'Bench press', sets:5, reps:'5', rest:'180s', note:'Peak strength. Explosive press.'},
+              {name:'Bulgarian split squat (max)', sets:3, reps:'6 each', rest:'90s', note:'Heaviest weight of the programme.'},
+              {name:'Push press', sets:3, reps:'8', rest:'90s', note:'Leg drive allowed. Power through overhead range.'},
+              {name:'FINISHER — Complex', sets:3, reps:'6 each', rest:'90s', note:'Barbell complex: RDL → Row → Clean → Press → Squat. No rest between movements.'},
+            ]
+          },
+          {
+            name: 'Session B — Hinge + Pull (Peak)',
+            exercises: [
+              {name:'Conventional deadlift', sets:5, reps:'3', rest:'180s', note:'Near-maximum. RPE 9–10. This is the peak.'},
+              {name:'Weighted pull-up', sets:5, reps:'4', rest:'180s', note:'Maximum load for 4 clean reps.'},
+              {name:'Hip thrust (pause reps)', sets:4, reps:'8', rest:'90s', note:'3-sec pause at top. Peak glute tension.'},
+              {name:'Barbell row (heavy)', sets:4, reps:'6', rest:'120s', note:'Heaviest rows of the programme.'},
+              {name:'FINISHER — Chipper', sets:1, reps:'for time', rest:'—', note:'50 KB swings + 40 box jumps + 30 push-ups + 20 pull-ups + 10 burpees. Record your time.'},
+            ]
+          }
+        ]
+      }
+    ]
+  },
+
+  // ── GLUTE GROWTH ──────────────────────────────────────────────────────────
+  {
+    id: 'glutes',
+    name: 'Glute Growth Programme',
+    icon: '🍑',
+    level: 'All levels',
+    duration: '12 weeks',
+    daysPerWeek: 4,
+    color: '#7B241C',
+    overview: 'A 12-week full-body programme with a strong glute focus — 4 sessions per week covering glutes, hamstrings, quads, upper body, and core. Session A is hip thrust and posterior chain dominant. Session B is squat and single-leg. Session C is deadlift and hamstring. Session D is upper body and core.',
+    phases: [
+      {
+        name: 'Phase 1 — Foundation (Weeks 1–4)',
+        weeks: [1,2,3,4],
+        note: 'Moderate loads. RPE 6–7. Prioritise mind-muscle connection and glute activation over weight. Complete the glute activation warm-up before every session.',
+        sessions: [
+          {
+            name: 'Session A — Glute focus: hip thrust + abductors',
+            exercises: [
+              {name:'Barbell or DB hip thrust', sets:4, reps:'15–20', rest:'75s', note:'Shoulders on bench. 2-sec squeeze at top. Drive through heels.'},
+              {name:'Romanian deadlift', sets:3, reps:'12', rest:'75s', note:'3-sec lower. Hamstrings and glutes stretch fully.'},
+              {name:'Seated leg curl machine', sets:3, reps:'15', rest:'60s', note:'Slow 3-sec lower. Full range. Feel the hamstring contract and stretch.'},
+              {name:'Hip abduction machine', sets:3, reps:'20', rest:'60s', note:'Squeeze outer glutes at end range. 2-sec return.'},
+              {name:'Cable glute kickback', sets:3, reps:'15 each', rest:'60s', note:'Drive heel back and up. Squeeze hard at top.'},
+              {name:'Lateral band walk', sets:3, reps:'12 each', rest:'45s', note:'Stay low. Controlled steps. Side glute burning.'},
+            ]
+          },
+          {
+            name: 'Session B — Glute + quad: squat pattern',
+            exercises: [
+              {name:'Goblet squat', sets:4, reps:'15', rest:'75s', note:'Sit back and down. Squeeze glutes hard at top.'},
+              {name:'Bulgarian split squat', sets:3, reps:'12 each', rest:'90s', note:'Front foot forward. Feel the front glute working.'},
+              {name:'Step-up', sets:3, reps:'12 each', rest:'75s', note:'Drive through top heel. Tall torso throughout.'},
+              {name:'Sumo squat (pulse)', sets:3, reps:'20', rest:'60s', note:'Wide stance, toes out. Pulse at bottom third.'},
+              {name:'Single-leg calf raise', sets:3, reps:'15 each', rest:'60s', note:'Slow 3-sec lower. Full range.'},
+              {name:'Glute bridge (banded)', sets:3, reps:'20', rest:'60s', note:'Band above knees. Push knees out throughout.'},
+            ]
+          },
+          {
+            name: 'Session C — Glute + hamstring: hinge pattern',
+            exercises: [
+              {name:'Conventional or sumo deadlift', sets:4, reps:'10', rest:'90s', note:'Squeeze glutes hard at lockout. Learn the pattern.'},
+              {name:'Single-leg RDL', sets:3, reps:'10 each', rest:'75s', note:'Hinge at hip. Glute and hamstring load. Hips square.'},
+              {name:'Seated leg curl machine', sets:3, reps:'12–15', rest:'60s', note:'Slow 3-sec eccentric. Full ROM.'},
+              {name:'Cable pull-through', sets:3, reps:'15', rest:'60s', note:'Hinge forward, drive hips to full extension. Squeeze at top.'},
+              {name:'Adductor machine', sets:3, reps:'15–20', rest:'60s', note:'Controlled return. Inner thigh development.'},
+              {name:'Fire hydrant (banded)', sets:3, reps:'15 each', rest:'45s', note:'Controlled arc. Outer and upper glute.'},
+            ]
+          },
+          {
+            name: 'Session D — Upper body + core',
+            exercises: [
+              {name:'DB bench press or push-up', sets:4, reps:'12–15', rest:'75s', note:'3-sec lower. Full range. Elbows at 45°.'},
+              {name:'TRX row or dumbbell row', sets:4, reps:'12', rest:'75s', note:'Pull elbows back and down. Shoulder blades together.'},
+              {name:'DB shoulder press', sets:3, reps:'12', rest:'75s', note:'Full overhead extension. No excessive back arch.'},
+              {name:'Band pull-apart', sets:3, reps:'20', rest:'45s', note:'Arms straight. Pull through rear delts.'},
+              {name:'Bicep curl', sets:3, reps:'12', rest:'60s', note:'Slow 3-sec lower. Elbows pinned to sides.'},
+              {name:'Dead bug', sets:3, reps:'8 each', rest:'60s', note:'Opposite arm and leg. Lower back stays flat.'},
+            ]
+          }
+        ]
+      },
+      {
+        name: 'Phase 2 — Build (Weeks 5–8)',
+        weeks: [5,6,7,8],
+        note: 'Load increases 10–20%. Supersets introduced on Sessions A, B, C. RPE 7–8. Target hip thrust PR every 2 weeks.',
+        sessions: [
+          {
+            name: 'Session A — Heavy hip thrust + superset volume',
+            exercises: [
+              {name:'Barbell hip thrust (heavy)', sets:5, reps:'10–12', rest:'90s', note:'Heavy. 2-sec squeeze at top every rep.'},
+              {name:'Single-leg hip thrust (SS A1)', sets:4, reps:'10 each', rest:'SS', note:'Superset with seated leg curl. Drive through working heel.'},
+              {name:'Seated leg curl machine (SS A2)', sets:4, reps:'15', rest:'90s', note:'SS after hip thrust. Slow 3-sec lower. Full range.'},
+              {name:'Cable kickback heavy (SS B1)', sets:4, reps:'12 each', rest:'SS', note:'Superset with abduction. Heavier than Phase 1.'},
+              {name:'Cable hip abduction (SS B2)', sets:4, reps:'15 each', rest:'90s', note:'Drive leg out and slightly back. Slow return.'},
+              {name:'Hip thrust pulse (burnout)', sets:2, reps:'25–30', rest:'60s', note:'Fast pulses at top third of range. Maximum burn.'},
+            ]
+          },
+          {
+            name: 'Session B — Heavy squat + split squat superset',
+            exercises: [
+              {name:'Barbell back squat (SS A1)', sets:5, reps:'6–8', rest:'SS', note:'Superset with RDL. Full depth. Squeeze glutes at top.'},
+              {name:'Romanian deadlift (SS A2)', sets:5, reps:'10', rest:'120s', note:'SS after squat. 3-sec lower. Hamstrings and glutes.'},
+              {name:'Bulgarian split squat (SS B1)', sets:4, reps:'10 each', rest:'SS', note:'Heavier DBs. Lean forward for glute emphasis.'},
+              {name:'Single-leg hip thrust (SS B2)', sets:4, reps:'10 each', rest:'90s', note:'SS after split squat. Heavy DB on hip.'},
+              {name:'Seated calf raise machine', sets:4, reps:'15', rest:'60s', note:'Full range. Slow 3-sec lower.'},
+            ]
+          },
+          {
+            name: 'Session C — Deadlift strength + hamstring superset',
+            exercises: [
+              {name:'Conventional deadlift', sets:5, reps:'5', rest:'180s', note:'Work up to heavy 5. Squeeze glutes at lockout.'},
+              {name:'Hip thrust pause rep (SS A1)', sets:4, reps:'10', rest:'SS', note:'3-sec pause at full extension. Maximum glute tension.'},
+              {name:'Seated leg curl (SS A2)', sets:4, reps:'12–15', rest:'90s', note:'SS after hip thrust. Slow 4-sec lower.'},
+              {name:'Cable pull-through (heavy)', sets:4, reps:'12', rest:'75s', note:'Explosive extension. Squeeze hard at top.'},
+              {name:'Leg press (feet high, wide)', sets:4, reps:'15', rest:'75s', note:'High foot placement targets glutes over quads.'},
+            ]
+          },
+          {
+            name: 'Session D — Upper body compound strength',
+            exercises: [
+              {name:'DB or BB bench press', sets:4, reps:'8–10', rest:'90s', note:'Progress from Phase 1. 3-sec lower, explosive press.'},
+              {name:'Weighted pull-up or lat pulldown', sets:4, reps:'6–8', rest:'90s', note:'Full hang. Drive elbows down and back.'},
+              {name:'DB shoulder press (SS A1)', sets:3, reps:'10', rest:'SS', note:'SS with face pull. Strict press.'},
+              {name:'Cable face pull (SS A2)', sets:3, reps:'15', rest:'75s', note:'Pull to face. External rotation at end range.'},
+              {name:'Pallof press', sets:3, reps:'10 each', rest:'60s', note:'Anti-rotation. Core stability.'},
+            ]
+          }
+        ]
+      },
+      {
+        name: 'Phase 3 — Peak (Weeks 9–12)',
+        weeks: [9,10,11,12],
+        note: 'Maximum load. Advanced techniques: drop sets, pause reps, 1.5 reps, slow eccentrics. Week 11 = deload. Week 12 = peak.',
+        sessions: [
+          {
+            name: 'Session A — Max hip thrust + advanced techniques',
+            exercises: [
+              {name:'Barbell hip thrust (max load)', sets:5, reps:'6–8', rest:'120s', note:'Heaviest weight. 3-sec pause at top every rep.'},
+              {name:'Hip thrust drop set (final set)', sets:4, reps:'8 + drop', rest:'120s', note:'Work heavy then drop 20% and continue immediately.'},
+              {name:'Single-leg hip thrust (pause rep)', sets:4, reps:'8 each', rest:'90s', note:'3-sec pause at top each rep. Maximum activation.'},
+              {name:'Nordic hamstring curl', sets:4, reps:'5–6', rest:'90s', note:'5-sec eccentric. Extreme hamstring demand.'},
+              {name:'Hip abduction machine (drop set)', sets:3, reps:'10 + drop', rest:'90s', note:'Drop set on final set only.'},
+              {name:'Hip thrust pulse (burnout)', sets:2, reps:'30', rest:'60s', note:'Maximum burn. Hold 5 sec at top after final rep.'},
+            ]
+          },
+          {
+            name: 'Session B — Peak squat + 1.5 reps',
+            exercises: [
+              {name:'Barbell back squat (heavy)', sets:5, reps:'5', rest:'180s', note:'Work up to 5RM. Full depth. Explosive drive.'},
+              {name:'Bulgarian split squat (1.5 rep)', sets:4, reps:'8 each', rest:'90s', note:'Full down, halfway up, full up = 1 rep.'},
+              {name:'Romanian deadlift (slow eccentric)', sets:4, reps:'8', rest:'90s', note:'5-sec lower. Feel the full stretch. Explosive up.'},
+              {name:'Leg press (feet high, drop set)', sets:3, reps:'10 + drop', rest:'90s', note:'High foot placement. Drop set on final set.'},
+              {name:'Standing calf raise (single-leg)', sets:4, reps:'12–15 each', rest:'60s', note:'Add DB. Slow 4-sec lower. Full range.'},
+            ]
+          },
+          {
+            name: 'Session C — Peak hinge + giant set',
+            exercises: [
+              {name:'Conventional deadlift (peak)', sets:5, reps:'3–5', rest:'180s', note:'Maximum load. Squeeze glutes at lockout every rep.'},
+              {name:'Hip thrust (pause heavy)', sets:4, reps:'8', rest:'90s', note:'3-sec pause at full extension. Every rep.'},
+              {name:'Seated leg curl (1.5 rep)', sets:4, reps:'10', rest:'90s', note:'Full curl, halfway down, back up = 1 rep.'},
+              {name:'Giant set — no rest A/B/C', sets:3, reps:'15 each', rest:'90s after', note:'Cable kickback → Fire hydrant → Donkey kick. No rest between. 90s after all three.'},
+            ]
+          },
+          {
+            name: 'Session D — Upper body peak',
+            exercises: [
+              {name:'BB bench press or weighted push-up', sets:5, reps:'5–6', rest:'180s', note:'Heavy compound press. Control eccentric, explosive press.'},
+              {name:'Weighted pull-up', sets:5, reps:'5–6', rest:'180s', note:'Full hang. Slow 3-sec lower. Maximum pulling strength.'},
+              {name:'BB or DB overhead press', sets:4, reps:'6–8', rest:'90s', note:'Strict press. Core braced throughout.'},
+              {name:'Cable face pull + external rotation', sets:4, reps:'15', rest:'60s', note:'Rear delt and rotator cuff health.'},
+              {name:'Renegade row', sets:3, reps:'8 each', rest:'75s', note:'Push-up position. Row one arm. Resist hip rotation.'},
+            ]
+          }
+        ]
+      }
+    ]
+  },
+
+  // ── WINTER TEAM SPORT ─────────────────────────────────────────────────────
+  {
+    id: 'winter_sport',
+    name: 'Winter Team Sport Plan',
+    icon: '🏉',
+    level: 'Intermediate+',
+    duration: '12 weeks',
+    daysPerWeek: 3,
+    color: '#1B2631',
+    overview: 'A 12-week gym programme for rugby, football, hockey, and netball players. Three phases: Pre-season Build (strength foundation), Pre-season Peak (sport-specific conditioning and speed), and In-season Maintenance (keep what you built). Designed to fit around 2 club training sessions and a weekly match.',
+    phases: [
+      {
+        name: 'Phase 1 — Pre-Season Build (Weeks 1–4)',
+        weeks: [1,2,3,4],
+        note: 'Build the strength base. 3 gym sessions per week. RPE 6–8. Rest 90–120s between sets. Week 4 = deload.',
+        sessions: [
+          {
+            name: 'Session A — Lower body power',
+            exercises: [
+              {name:'Barbell back squat or goblet squat', sets:4, reps:'6–8', rest:'120s', note:'Full depth. Explosive drive up. The most transferable lift for team sport.'},
+              {name:'Romanian deadlift', sets:4, reps:'8', rest:'90s', note:'3-sec lower. Posterior chain. Strong glutes = faster athlete.'},
+              {name:'Bulgarian split squat', sets:3, reps:'8 each', rest:'90s', note:'DBs at sides. Single-leg strength directly transfers to sprinting.'},
+              {name:'Hip thrust', sets:3, reps:'12', rest:'75s', note:'Heavy. Squeeze at top. Glute power is acceleration power.'},
+              {name:'Single-leg calf raise', sets:3, reps:'15 each', rest:'60s', note:'Slow eccentric. Essential for Achilles health in running sports.'},
+              {name:'Pallof press', sets:3, reps:'10 each', rest:'60s', note:'Anti-rotation core. Transfers to contact and change of direction.'},
+            ]
+          },
+          {
+            name: 'Session B — Upper body strength',
+            exercises: [
+              {name:'Barbell or DB bench press', sets:4, reps:'6–8', rest:'120s', note:'3-sec lower. Upper body pressing for contact and court battles.'},
+              {name:'Barbell or DB row', sets:4, reps:'8–10', rest:'90s', note:'Retract scapula. Hold 1 sec at top. Pulls balance pushes.'},
+              {name:'DB shoulder press', sets:3, reps:'10', rest:'90s', note:'Full overhead extension. Shoulder resilience.'},
+              {name:'Weighted pull-up or lat pulldown', sets:3, reps:'6–8', rest:'90s', note:'Full hang. Drive elbows down. Lat strength for all sports.'},
+              {name:'Face pull', sets:3, reps:'15', rest:'60s', note:'External rotation. Rear delt. Shoulder injury prevention.'},
+              {name:"Farmer's carry", sets:3, reps:'30m', rest:'75s', note:'Heavy. Walk tall. Grip, core, and whole-body stability.'},
+            ]
+          },
+          {
+            name: 'Session C — Explosive power',
+            exercises: [
+              {name:'Trap bar or DB deadlift (explosive)', sets:4, reps:'5 (fast)', rest:'120s', note:'Drive through the floor explosively. Rate of force development.'},
+              {name:'Box jump or squat jump', sets:4, reps:'5', rest:'90s', note:'Maximum height. Full hip extension at top. Land softly.'},
+              {name:'Broad jump', sets:3, reps:'5', rest:'90s', note:'Swing arms, drive forward. Stick the landing. Power + decel.'},
+              {name:'DB hang clean', sets:3, reps:'5', rest:'90s', note:'Explosive triple extension. Catch at shoulders. Power development.'},
+              {name:'Single-leg Romanian DL', sets:3, reps:'8 each', rest:'75s', note:'Balance and posterior chain. Reduces hamstring and ACL risk.'},
+              {name:'Copenhagen plank', sets:3, reps:'20–30 sec each', rest:'60s', note:'Inner thigh and groin. Adductor injury prevention.'},
+            ]
+          }
+        ]
+      },
+      {
+        name: 'Phase 2 — Pre-Season Peak (Weeks 5–8)',
+        weeks: [5,6,7,8],
+        note: 'Convert strength to sport-specific speed and power. Contrast training introduced. Week 8 = deload. RPE 7–9.',
+        sessions: [
+          {
+            name: 'Gym A — Heavy lower + contrast',
+            exercises: [
+              {name:'Barbell back squat (heavy)', sets:4, reps:'5', rest:'180s', note:'Work up to heavy 5. Explosive drive phase.'},
+              {name:'Trap bar deadlift + jump squat', sets:4, reps:'4 DL + 6 jumps', rest:'120s', note:'Contrast pair: heavy pull then explosive jump. 15-20s between.'},
+              {name:'Bulgarian split squat (heavy)', sets:3, reps:'8 each', rest:'90s', note:'Heavier DBs. Single-leg power for sprinting.'},
+              {name:'Nordic hamstring curl', sets:3, reps:'5–6', rest:'90s', note:'5-sec eccentric. Most important injury prevention exercise in season.'},
+              {name:'Copenhagen plank (weighted)', sets:3, reps:'25 sec each', rest:'60s', note:'Adductor strength. Field sport injury prevention.'},
+            ]
+          },
+          {
+            name: 'Gym B — Upper body maintained',
+            exercises: [
+              {name:'Bench press (heavy)', sets:4, reps:'5–6', rest:'120s', note:'Maintain or increase Phase 1 loads.'},
+              {name:'Weighted pull-up', sets:4, reps:'5–6', rest:'120s', note:'Add load. Full range. Lat and mid-back strength.'},
+              {name:'DB shoulder press (SS A1)', sets:3, reps:'10', rest:'SS', note:'Superset with face pull. Shoulder health.'},
+              {name:'Cable face pull (SS A2)', sets:3, reps:'15', rest:'75s', note:'External rotation. Rear delt. Non-negotiable.'},
+              {name:'Renegade row', sets:3, reps:'8 each', rest:'75s', note:'Core anti-rotation + pulling strength combined.'},
+              {name:'Ab wheel rollout', sets:3, reps:'8–10', rest:'60s', note:'Core anti-extension. Transfers to all contact movements.'},
+            ]
+          },
+          {
+            name: 'Speed + Agility Session',
+            exercises: [
+              {name:'Sprint acceleration runs', sets:3, reps:'20m × 3', rest:'120s', note:'60–90% effort. Drive phase focus. Arm mechanics.'},
+              {name:'Agility ladder — 4 patterns', sets:3, reps:'3 reps each', rest:'90s', note:'Two feet in, lateral shuffle, in-in-out, single-leg hops.'},
+              {name:'T-drill or 505 change of direction', sets:4, reps:'3 each direction', rest:'90s', note:'Full effort. Time yourself each week to track improvement.'},
+              {name:'Repeat sprint conditioning', sets:6, reps:'30 sec on / 90 sec walk', rest:'90s walk', note:'Build to 8 × 30 sec in week 7. Sport shuttle format.'},
+            ]
+          }
+        ]
+      },
+      {
+        name: 'Phase 3 — In-Season (Weeks 9–12)',
+        weeks: [9,10,11,12],
+        note: 'Minimum effective dose. 2 gym sessions per week. Same weights as Phase 2 — reduced sets. Never gym the day before a match.',
+        sessions: [
+          {
+            name: 'In-season Full Body (35–45 min)',
+            exercises: [
+              {name:'Barbell or goblet squat', sets:3, reps:'5', rest:'120s', note:'Maintain Phase 2 load. Explosive concentric. Neural activation.'},
+              {name:'Romanian deadlift', sets:3, reps:'6', rest:'90s', note:'Maintain load. Posterior chain health through the season.'},
+              {name:'Bench press', sets:3, reps:'5–6', rest:'90s', note:'Maintain strength. No new maxes during the season.'},
+              {name:'Weighted pull-up or lat pulldown', sets:3, reps:'6', rest:'90s', note:'Maintain pulling strength. Shoulder health.'},
+              {name:'Box jump', sets:3, reps:'4', rest:'75s', note:'Express power. Nervous system activation each session.'},
+              {name:'Nordic hamstring curl', sets:2, reps:'5', rest:'75s', note:'Most important injury prevention exercise. Never skip this.'},
+              {name:'Copenhagen plank', sets:2, reps:'20 sec each', rest:'60s', note:'Adductor and groin protection through the season.'},
+            ]
+          }
+        ]
+      }
+    ]
+  }
+];
+
+
+// ── PROGRAMME STATE ───────────────────────────────────────────────────────
+// S.activeProg = { progId, phaseIdx, weekNum, sessionIdx }
+// stored in localStorage as hc_active_prog
+// S.progHistory = [{progId, phaseIdx, weekNum, sessionIdx, date}] stored as hc_prog_history
+
+function loadProgState() {
+  try {
+    var ap = localStorage.getItem('hc_active_prog');
+    if (ap) S.activeProg = JSON.parse(ap);
+    var ph = localStorage.getItem('hc_prog_history');
+    if (ph) S.progHistory = JSON.parse(ph);
+  } catch(e) {}
+}
+function saveProgState() {
+  try {
+    if (S.activeProg) localStorage.setItem('hc_active_prog', JSON.stringify(S.activeProg));
+    else localStorage.removeItem('hc_active_prog');
+    localStorage.setItem('hc_prog_history', JSON.stringify(S.progHistory || []));
+  } catch(e) {}
+}
+
+
+
+// ── PROGRAMMES PAGE ───────────────────────────────────────────────────────
+function renderProgrammesPage() {
+  document.getElementById('prog-list-view').style.display = 'block';
+  document.getElementById('prog-detail-view').style.display = 'none';
+  renderActiveProgrammeBanner();
+  renderProgrammesGrid();
+}
+
+function renderActiveProgrammeBanner() {
+  var el = document.getElementById('active-prog-banner');
+  if (!S.activeProg) { el.style.display = 'none'; return; }
+  var prog = PROGRAMMES.find(function(p){ return p.id === S.activeProg.progId; });
+  if (!prog) { el.style.display = 'none'; return; }
+  el.style.display = 'block';
+  var phase = prog.phases[S.activeProg.phaseIdx];
+  var totalWeeks = prog.phases.reduce(function(a,ph){ return a + ph.weeks.length; }, 0);
+  var h = [];
+  h.push('<div class="active-prog-banner-inner">');
+  h.push('<div style="font-size:12px;font-weight:700;color:rgba(255,255,255,0.55);margin-bottom:4px;letter-spacing:0.5px">ACTIVE PROGRAMME</div>');
+  h.push('<div style="font-size:18px;font-weight:700;letter-spacing:-0.3px;margin-bottom:2px">' + prog.icon + ' ' + esc(prog.name) + '</div>');
+  h.push('<div style="font-size:13px;color:rgba(255,255,255,0.6);margin-bottom:14px">' + esc(phase.name) + ' · Week ' + S.activeProg.weekNum + ' of ' + totalWeeks + '</div>');
+  h.push('<button class="btn btn-primary btn-full" onclick="loadCurrentSession()" style="background:#e63946;font-size:15px;padding:13px">Load this week&#39;s session</button>');
+  h.push('</div>');
+  el.innerHTML = h.join('');
+}
+
+function renderProgrammesGrid() {
+  var el = document.getElementById('programmes-grid');
+  var h = [];
+  PROGRAMMES.forEach(function(prog, idx) {
+    var isActive = S.activeProg && S.activeProg.progId === prog.id;
+    h.push('<div class="prog-card" data-progidx="' + idx + '" onclick="showProgDetail(PROGRAMMES[this.dataset.progidx].id)">');
+    h.push('<div class="prog-card-header" style="background:' + prog.color + '">');
+    h.push('<div class="prog-card-icon">' + prog.icon + '</div>');
+    h.push('<div class="prog-card-name">' + esc(prog.name) + '</div>');
+    h.push('<div class="prog-card-meta"><span>' + prog.level + '</span> &middot; <span>' + prog.duration + '</span> &middot; <span>' + prog.daysPerWeek + ' days/week</span></div>');
+    h.push('</div>');
+    h.push('<div class="prog-card-body">');
+    h.push('<div class="prog-card-desc">' + esc(prog.overview.slice(0,100)) + '&hellip;</div>');
+    if (isActive) h.push('<span class="prog-active-badge">Active</span>');
+    h.push('</div></div>');
+  });
+  el.innerHTML = h.join('');
+}
+
+// Store current prog being viewed so session buttons can reference it
+var _currentProgId = null;
+
+
+function showProgDetail(progId) {
+  var prog = PROGRAMMES.find(function(p){ return p.id === progId; });
+  if (!prog) return;
+  _currentProgId = progId;
+  document.getElementById('prog-list-view').style.display = 'none';
+  document.getElementById('prog-detail-view').style.display = 'block';
+  var isActive = S.activeProg && S.activeProg.progId === progId;
+  var totalWeeks = prog.phases.reduce(function(a,ph){ return a + ph.weeks.length; }, 0);
+  var h = [];
+
+  h.push('<div style="display:flex;align-items:flex-start;gap:12px;margin-bottom:14px">');
+  h.push('<div style="font-size:36px">' + prog.icon + '</div>');
+  h.push('<div><div style="font-size:20px;font-weight:700;letter-spacing:-0.4px">' + esc(prog.name) + '</div>');
+  h.push('<div style="font-size:13px;color:var(--text-muted);margin-top:3px">' + prog.level + ' &middot; ' + prog.duration + ' &middot; ' + prog.daysPerWeek + ' days/week</div></div></div>');
+  h.push('<div class="card"><p style="font-size:14px;line-height:1.6;color:var(--text-mid)">' + esc(prog.overview) + '</p></div>');
+
+  if (isActive) {
+    h.push('<div class="prog-week-tracker">');
+    h.push('<div style="font-size:14px;font-weight:700;margin-bottom:2px">Your progress</div>');
+    h.push('<div style="font-size:12px;color:var(--text-muted)">Week ' + S.activeProg.weekNum + ' of ' + totalWeeks + '</div>');
+    h.push('<div class="week-dots">');
+    for (var w = 1; w <= totalWeeks; w++) {
+      var cls = w < S.activeProg.weekNum ? 'done' : w === S.activeProg.weekNum ? 'current' : '';
+      h.push('<div class="week-dot ' + cls + '">' + w + '</div>');
+    }
+    h.push('</div>');
+    h.push('<div style="display:flex;gap:8px;margin-top:4px">');
+    h.push('<button class="btn btn-primary" style="flex:1" onclick="loadCurrentSession()">Load this week&#39;s session</button>');
+    h.push('<button class="btn btn-ghost btn-sm" onclick="advanceWeek()">Next week &rsaquo;</button>');
+    h.push('</div>');
+    h.push('<button class="btn btn-full" style="margin-top:8px;color:#c1121f;font-size:13px;background:none;border:none;cursor:pointer;font-family:inherit" onclick="confirmLeave()">Leave programme</button>');
+    h.push('</div>');
+  } else {
+    h.push('<button class="btn btn-primary btn-full" style="margin-bottom:16px;padding:14px;font-size:15px" onclick="startProgramme(_currentProgId)">Start this programme</button>');
+  }
+
+  prog.phases.forEach(function(phase, pi) {
+    h.push('<div class="phase-block">');
+    h.push('<div class="phase-title">' + esc(phase.name) + '</div>');
+    h.push('<div class="phase-note">' + esc(phase.note) + '</div>');
+    phase.sessions.forEach(function(sess, si) {
+      var sid = 'sess_' + pi + '_' + si;
+      h.push('<div class="session-item">');
+      h.push('<div class="session-item-head" data-sid="' + sid + '" onclick="toggleSession(this.dataset.sid)">');
+      h.push('<div><div class="session-item-name">' + esc(sess.name) + '</div>');
+      h.push('<div class="session-item-count">' + sess.exercises.length + ' exercises</div></div>');
+      h.push('<span id="chevron_' + sid + '" style="color:var(--text-muted);font-size:18px">&rsaquo;</span>');
+      h.push('</div>');
+      h.push('<div id="' + sid + '" style="display:none" class="session-ex-list">');
+      h.push('<button class="btn btn-primary btn-full" style="margin-bottom:12px" data-pi="' + pi + '" data-si="' + si + '" onclick="loadSessionAsWorkout(parseInt(this.dataset.pi),parseInt(this.dataset.si),_currentProgId)">Log this session</button>');
+      sess.exercises.forEach(function(ex) {
+        h.push('<div class="session-ex-row">');
+        h.push('<div><div class="session-ex-name">' + esc(ex.name) + '</div>');
+        h.push('<div class="session-ex-detail">' + esc(String(ex.reps)) + ' &middot; Rest ' + esc(ex.rest) + '</div>');
+        if (ex.note) h.push('<div style="font-size:11px;color:var(--text-muted);margin-top:2px;line-height:1.4">' + esc(ex.note) + '</div>');
+        h.push('</div>');
+        h.push('<div class="session-ex-sets">' + ex.sets + ' sets</div>');
+        h.push('</div>');
+      });
+      h.push('</div></div>');
+    });
+    h.push('</div>');
+  });
+
+  document.getElementById('prog-detail-content').innerHTML = h.join('');
+  document.querySelector('.scroll-area').scrollTop = 0;
+}
+
+
+function confirmLeave() {
+  if (confirm('Leave this programme? Your progress will be reset.')) { leaveProgramme(); }
+}
+
+function toggleSession(id) {
+  var el = document.getElementById(id);
+  var ch = document.getElementById('chevron_' + id);
+  if (el.style.display === 'none') {
+    el.style.display = 'block';
+    if (ch) ch.style.transform = 'rotate(90deg)';
+  } else {
+    el.style.display = 'none';
+    if (ch) ch.style.transform = '';
+  }
+}
+
+function backToProgList() {
+  document.getElementById('prog-list-view').style.display = 'block';
+  document.getElementById('prog-detail-view').style.display = 'none';
+}
+
+function startProgramme(progId) {
+  var prog = PROGRAMMES.find(function(p){ return p.id === progId; });
+  if (!prog) return;
+  if (S.activeProg && !confirm('You are already on ' + (PROGRAMMES.find(function(p){ return p.id === S.activeProg.progId; })||{}).name + '. Switch to this one? Your current progress will be lost.')) return;
+  S.activeProg = { progId: progId, phaseIdx: 0, weekNum: 1, sessionIdx: 0 };
+  saveProgState();
+  showProgDetail(progId);
+}
+
+function leaveProgramme() {
+  S.activeProg = null;
+  saveProgState();
+  renderProgrammesPage();
+}
+
+function advanceWeek() {
+  if (!S.activeProg) return;
+  var prog = PROGRAMMES.find(function(p){ return p.id === S.activeProg.progId; });
+  if (!prog) return;
+  S.activeProg.weekNum++;
+  S.activeProg.sessionIdx = 0;
+  // Check if we've moved into next phase
+  var weeksIntoPhase = 0;
+  for (var pi = 0; pi < prog.phases.length; pi++) {
+    weeksIntoPhase += prog.phases[pi].weeks.length;
+    if (S.activeProg.weekNum <= weeksIntoPhase) {
+      S.activeProg.phaseIdx = pi;
+      break;
+    }
+  }
+  saveProgState();
+  showProgDetail(S.activeProg.progId);
+}
+
+function loadCurrentSession() {
+  if (!S.activeProg) return;
+  var prog = PROGRAMMES.find(function(p){ return p.id === S.activeProg.progId; });
+  if (!prog) return;
+  var phase = prog.phases[S.activeProg.phaseIdx];
+  var si = S.activeProg.sessionIdx % phase.sessions.length;
+  loadSessionAsWorkout(S.activeProg.phaseIdx, si, S.activeProg.progId);
+}
+
+function loadSessionAsWorkout(phaseIdx, sessIdx, progId) {
+  var prog = PROGRAMMES.find(function(p){ return p.id === progId; });
+  if (!prog) return;
+  var phase = prog.phases[phaseIdx];
+  var sess = phase.sessions[sessIdx];
+  // Switch to log tab and load the session
+  nav('log');
+  document.getElementById('wname').value = sess.name;
+  beginWorkout();
+  // Match exercises from the session to the exercise library (or create on the fly)
+  sess.exercises.forEach(function(ex) {
+    // Try to find in library by name (case-insensitive)
+    var found = S.exercises.find(function(e){ return e.name.toLowerCase() === ex.name.toLowerCase(); });
+    if (!found) {
+      // Create a temporary exercise entry
+      found = { id: 'prog_' + Date.now() + '_' + Math.random(), name: ex.name, muscle: 'Other', equip: 'Other', type: 'Weight + reps' };
+    }
+    // Add to workout with correct number of sets
+    var numSets = parseInt(ex.sets) || 3;
+    // Special case: if sets is "3 rounds" or similar, default to 3
+    if (isNaN(numSets)) numSets = 3;
+    addExToWorkout(found);
+    // Set correct number of sets (default adds 1, we need more)
+    var wi = S.active.exercises.length - 1;
+    for (var s = 1; s < numSets; s++) {
+      S.active.exercises[wi].sets.push({ w: '', r: ex.reps || '', rpe: '' });
+    }
+    // Pre-fill reps from programme
+    S.active.exercises[wi].sets.forEach(function(set) {
+      set.r = ex.reps || '';
+    });
+  });
+  renderExBlocks();
+  // Advance session index in active programme
+  if (S.activeProg && S.activeProg.progId === progId) {
+    var phase2 = PROGRAMMES.find(function(p){ return p.id === progId; }).phases[S.activeProg.phaseIdx];
+    S.activeProg.sessionIdx = (S.activeProg.sessionIdx + 1) % phase2.sessions.length;
+    saveProgState();
+  }
+}
+
+
+// ── CARDIO + QUICK LOG STATE ─────────────────────────────────────────────
+
+function loadCardioState() {
+  try {
+    var cs = localStorage.getItem('hc_cardio');
+    var ql = localStorage.getItem('hc_quicklogs');
+    if (cs) S.cardioSessions = JSON.parse(cs);
+    if (ql) S.quickLogs = JSON.parse(ql);
+  } catch(e) {}
+}
+function saveCardioState() {
+  try {
+    localStorage.setItem('hc_cardio', JSON.stringify(S.cardioSessions));
+    localStorage.setItem('hc_quicklogs', JSON.stringify(S.quickLogs));
+  } catch(e) {}
+}
+
+// ── LOG TAB SWITCHING ─────────────────────────────────────────────────────
+function switchLogTab(tab) {
+  ['strength','cardio','quick'].forEach(function(t) {
+    document.getElementById('log-tab-' + t).style.display = t === tab ? 'block' : 'none';
+    document.getElementById('ltab-' + t).classList.toggle('active', t === tab);
+  });
+  if (tab === 'quick') {
+    // Set today's date
+    var today = new Date().toISOString().split('T')[0];
+    document.getElementById('quick-date').value = today;
+    renderQuickExercises();
+  }
+}
+
+// ── HISTORY TAB SWITCHING ─────────────────────────────────────────────────
+function switchHistoryTab(tab) {
+  document.getElementById('hist-strength-view').style.display = tab === 'strength' ? 'block' : 'none';
+  document.getElementById('hist-cardio-view').style.display = tab === 'cardio' ? 'block' : 'none';
+  document.getElementById('htab-strength').classList.toggle('active', tab === 'strength');
+  document.getElementById('htab-cardio').classList.toggle('active', tab === 'cardio');
+  if (tab === 'cardio') renderCardioHistory();
+}
+
+// ── CARDIO LOGGING ────────────────────────────────────────────────────────
+function selectCardioType(el, type) {
+  document.querySelectorAll('.cardio-type-btn').forEach(function(b){ b.classList.remove('selected'); });
+  el.classList.add('selected');
+  S.selectedCardioType = type;
+}
+
+function saveCardioSession() {
+  var dur = parseInt(document.getElementById('cardio-duration').value);
+  if (!dur || dur < 1) { alert('Please enter a duration'); return; }
+  var dist = parseFloat(document.getElementById('cardio-distance').value) || null;
+  var zone = parseInt(document.getElementById('cardio-zone').value);
+  var notes = document.getElementById('cardio-notes').value.trim();
+  var session = {
+    id: 'c' + Date.now(),
+    type: S.selectedCardioType,
+    duration: dur,
+    distance: dist,
+    zone: zone,
+    notes: notes,
+    date: new Date().toISOString()
+  };
+  S.cardioSessions.push(session);
+  saveCardioState();
+  // Reset form
+  document.getElementById('cardio-duration').value = '';
+  document.getElementById('cardio-distance').value = '';
+  document.getElementById('cardio-notes').value = '';
+  document.getElementById('cardio-zone').value = '2';
+  // Show confirmation
+  alert('Cardio session saved! ' + S.selectedCardioType + ' · ' + dur + ' min' + (dist ? ' · ' + dist + ' km' : ''));
+  renderDash();
+}
+
+// ── CARDIO HISTORY ────────────────────────────────────────────────────────
+var ZONE_NAMES = ['','Recovery','Aerobic','Tempo','Threshold','Max effort'];
+var ZONE_COLORS = ['','#888','#1B6B3A','#7D6608','#1A4F7A','#922B21'];
+
+function renderCardioHistory() {
+  var cs = S.cardioSessions.slice().reverse();
+  // Summary stats
+  var totalMin = cs.reduce(function(a,c){ return a + c.duration; }, 0);
+  var totalKm  = cs.reduce(function(a,c){ return a + (c.distance||0); }, 0);
+  var statEl = document.getElementById('cardio-summary-stats');
+  statEl.innerHTML =
+    '<div class="cardio-stat"><div class="cardio-stat-val">' + cs.length + '</div><div class="cardio-stat-lbl">Sessions</div></div>' +
+    '<div class="cardio-stat"><div class="cardio-stat-val">' + totalMin + '</div><div class="cardio-stat-lbl">Total min</div></div>' +
+    '<div class="cardio-stat"><div class="cardio-stat-val">' + totalKm.toFixed(1) + '</div><div class="cardio-stat-lbl">Total km</div></div>';
+
+  var listEl = document.getElementById('cardio-history-list');
+  if (!cs.length) {
+    listEl.innerHTML = '<div class="empty"><div class="empty-icon">🏃</div><p>No cardio sessions logged yet</p></div>';
+    return;
+  }
+  var zoneIcons = ['','😴','🟢','🟡','🔴','💥'];
+  listEl.innerHTML = cs.map(function(c) {
+    var d = new Date(c.date);
+    var dateStr = d.toLocaleDateString('en-NZ', {weekday:'short', day:'numeric', month:'short'});
+    return '<div class="cardio-log-item">' +
+      '<div>' +
+        '<div class="cardio-log-name">' + esc(c.type) + '</div>' +
+        '<div class="cardio-log-meta">' + dateStr + (c.notes ? ' · ' + esc(c.notes) : '') + '</div>' +
+        '<div style="display:flex;gap:4px;margin-top:5px">' +
+          '<span class="tag">' + c.duration + ' min</span>' +
+          (c.distance ? '<span class="tag">' + c.distance + ' km</span>' : '') +
+          '<span class="tag" style="color:' + ZONE_COLORS[c.zone] + ';background:' + ZONE_COLORS[c.zone] + '18">Z' + c.zone + ' ' + ZONE_NAMES[c.zone] + '</span>' +
+        '</div>' +
+      '</div>' +
+    '</div>';
+  }).join('');
+}
+
+// ── QUICK LOG ─────────────────────────────────────────────────────────────
+function openQuickPicker() {
+  S.qpickerMuscle = 'All';
+  renderQPickerPills();
+  filterQuickPicker('');
+  document.getElementById('qpicker-search').value = '';
+  openModal('quick-picker-modal');
+}
+
+function renderQPickerPills() {
+  document.getElementById('qpicker-pills').innerHTML = MUSCLES.map(function(m) {
+    return '<button class="pill' + (m === S.qpickerMuscle ? ' active' : '') + '" onclick="setQPickerMuscle(\x22" + m + "\x22)">' + m + '</button>';
+  }).join('');
+}
+function setQPickerMuscle(m) { S.qpickerMuscle = m; renderQPickerPills(); filterQuickPicker(document.getElementById('qpicker-search').value); }
+
+function filterQuickPicker(q) {
+  var exs = S.exercises.filter(function(e) {
+    return (!q || e.name.toLowerCase().includes(q.toLowerCase())) && (S.qpickerMuscle === 'All' || e.muscle === S.qpickerMuscle);
+  });
+  document.getElementById('qpicker-list').innerHTML = exs.length
+    ? exs.map(function(e) {
+        return '<div class="ex-item" onclick="addToQuickLog(\x22" + e.id + "\x22)">' +
+          '<div><div class="ex-item-name">' + esc(e.name) + '</div>' +
+          '<div class="ex-item-meta">' + e.muscle + ' · ' + e.equip + '</div></div>' +
+          '<span style="color:var(--text-muted)">+</span></div>';
+      }).join('')
+    : '<div style="padding:24px;text-align:center;color:var(--text-muted);font-size:14px">No exercises found</div>';
+}
+
+function addToQuickLog(eid) {
+  var ex = S.exercises.find(function(e) { return e.id === eid; });
+  if (!ex) return;
+  // Don't add duplicates
+  if (S.quickExercises.find(function(q) { return q.ex.id === eid; })) {
+    closeModal('quick-picker-modal');
+    return;
+  }
+  S.quickExercises.push({ ex: ex, sets: [{ w: '', r: '' }, { w: '', r: '' }, { w: '', r: '' }] });
+  closeModal('quick-picker-modal');
+  renderQuickExercises();
+}
+
+function renderQuickExercises() {
+  var el = document.getElementById('quick-exercises-list');
+  var saveBtn = document.getElementById('quick-save-btn');
+  if (!S.quickExercises.length) {
+    el.innerHTML = '';
+    saveBtn.style.display = 'none';
+    return;
+  }
+  saveBtn.style.display = 'block';
+  var html = [];
+  S.quickExercises.forEach(function(item, qi) {
+    var isBW = item.ex.type === 'Bodyweight + reps';
+    var isTime = item.ex.type === 'Time (seconds)';
+    var col1 = isBW ? 'BW' : 'kg';
+    var col2 = isTime ? 'Secs' : 'Reps';
+    html.push('<div class="ex-block" style="margin-bottom:10px">');
+    html.push('<div class="ex-block-head">');
+    html.push('<span class="ex-block-name">' + esc(item.ex.name) + '</span>');
+    html.push('<div style="display:flex;gap:6px">');
+    html.push('<button class="btn btn-sm btn-ghost" onclick="addQuickSet(' + qi + ')">+ Set</button>');
+    html.push('<button class="icon-btn" onclick="removeQuickExercise(' + qi + ')">\uD83D\uDDD1</button>');
+    html.push('</div></div>');
+    html.push('<div class="set-header"><span></span><span>' + col1 + '</span><span>' + col2 + '</span><span></span><span></span></div>');
+    item.sets.forEach(function(s, si) {
+      html.push('<div class="set-row">');
+      html.push('<div class="set-num">' + (si + 1) + '</div>');
+      if (isBW) {
+        html.push('<div style="display:flex;align-items:center;justify-content:center;background:var(--secondary-bg);border-radius:10px;font-size:12px;color:var(--text-muted);font-weight:600">BW</div>');
+      } else {
+        html.push('<input class="set-input" type="number" inputmode="decimal" placeholder="kg" value="' + esc(s.w) + '" onchange="updateQuickSet(' + qi + ',' + si + ',0,this.value)" />');
+      }
+      html.push('<input class="set-input" type="number" inputmode="numeric" placeholder="' + col2.toLowerCase() + '" value="' + esc(s.r) + '" onchange="updateQuickSet(' + qi + ',' + si + ',1,this.value)" />');
+      html.push('<div></div>');
+      html.push('<button class="icon-btn" onclick="removeQuickSet(' + qi + ',' + si + ')">\u2715</button>');
+      html.push('</div>');
+    });
+    html.push('</div>');
+  });
+  html.push('<button class="btn btn-ghost btn-full" style="margin-top:4px" onclick="openQuickPicker()">+ Add another exercise</button>');
+  el.innerHTML = html.join('');
+}
+
+function updateQuickSet(qi, si, f, v) { if (f === 0) S.quickExercises[qi].sets[si].w = v; else S.quickExercises[qi].sets[si].r = v; }
+function addQuickSet(qi) { S.quickExercises[qi].sets.push({ w: '', r: '' }); renderQuickExercises(); }
+function removeQuickSet(qi, si) {
+  S.quickExercises[qi].sets.splice(si, 1);
+  if (!S.quickExercises[qi].sets.length) S.quickExercises[qi].sets.push({ w: '', r: '' });
+  renderQuickExercises();
+}
+function removeQuickExercise(qi) { S.quickExercises.splice(qi, 1); renderQuickExercises(); }
+
+function saveQuickLog() {
+  var date = document.getElementById('quick-date').value || new Date().toISOString().split('T')[0];
+  // Convert quick log into a standard workout entry so it appears in history
+  var workout = {
+    id: 'ql' + Date.now(),
+    name: 'Quick log — ' + new Date(date).toLocaleDateString('en-NZ', {day:'numeric', month:'short'}),
+    date: new Date(date + 'T12:00:00').toISOString(),
+    duration: 0,
+    isQuickLog: true,
+    exercises: S.quickExercises.map(function(item) {
+      return {
+        id: item.ex.id,
+        name: item.ex.name,
+        type: item.ex.type,
+        muscle: item.ex.muscle,
+        sets: item.sets.map(function(s) { return { w: s.w, r: s.r, rpe: '' }; })
+      };
+    })
+  };
+  S.workouts.push(workout);
+  persist();
+  S.quickExercises = [];
+  renderQuickExercises();
+  alert('Quick log saved!');
+  renderDash();
+}
+
 </script>
 </body>
 </html>
