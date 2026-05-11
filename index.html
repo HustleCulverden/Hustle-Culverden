@@ -59,10 +59,10 @@ html,body{height:100%;overflow:hidden;font-family:-apple-system,BlinkMacSystemFo
 .page.active{display:block}
 @keyframes fadeIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
 /* BOTTOM NAV */
-.bottom-nav{background:var(--tab-bg);border-top:0.5px solid var(--border);display:flex;flex-shrink:0;padding-bottom:var(--safe-bottom);z-index:10}
-.nav-item{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:9px 4px 8px;border:none;background:transparent;cursor:pointer;color:var(--text-muted);font-size:10px;font-family:inherit;gap:3px;transition:color .15s}
+.bottom-nav{background:var(--tab-bg);border-top:1px solid var(--border);display:flex;flex-shrink:0;padding-bottom:var(--safe-bottom);z-index:10;box-shadow:0 -2px 12px rgba(0,0,0,0.06)}
+.nav-item{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:12px 4px 10px;border:none;background:transparent;cursor:pointer;color:var(--text-muted);font-size:11px;font-weight:600;font-family:inherit;gap:5px;transition:color .15s;letter-spacing:0.2px}
 .nav-item.active{color:var(--red)}
-.nav-icon{font-size:22px;line-height:1}
+.nav-icon{font-size:26px;line-height:1}
 /* CARDS */
 .card{background:var(--card);border:0.5px solid var(--border);border-radius:16px;padding:16px;margin-bottom:12px}
 .card-title{font-size:15px;font-weight:600;margin-bottom:14px;letter-spacing:-0.2px}
@@ -501,8 +501,7 @@ input:focus,select:focus,textarea:focus{border-color:var(--red);box-shadow:0 0 0
       <span class="nav-icon">👤</span>
       <span>Me</span>
     </button>
-  </div>
-</div>
+  </div></div>
 
 <!-- EXERCISE PICKER MODAL -->
 <div class="overlay" id="picker-modal">
@@ -1843,6 +1842,218 @@ var PROGRAMMES = [
       }
     ]
   }
+  ,{
+    id: 'stage_edit',
+    name: 'The Stage Edit',
+    icon: '🏆',
+    level: 'Intermediate–Advanced',
+    duration: '16 weeks',
+    daysPerWeek: 5,
+    color: '#8B1A4A',
+    overview: 'A 16-week IFBB bikini competition prep programme. Glutes and shoulders are the priority, trained across multiple sessions each week. Five training days with three dedicated glute sessions, direct shoulder work twice per week, and rear delts three times. Stair climber cardio is built into every session. Three phases: Foundation (weeks 1–4), Hypertrophy (weeks 5–10), and Peak (weeks 11–16).',
+    phases: [
+      {
+        name: 'Phase 1 — Foundation (Weeks 1–4)',
+        weeks: [1,2,3,4],
+        note: 'RPE 6–7. Rest 90s between sets. Build work capacity and perfect movement patterns. Moderate load, strict form throughout. Do not rush the weight progression.',
+        sessions: [
+          {
+            name: 'Monday — Glutes & Hamstrings',
+            exercises: [
+              {name:'Hip thrust machine', sets:4, reps:'8–10', rest:'90s', note:'Drive through your heels, not your toes. 2 sec up, 1 sec hold at top. This shifts tension from quads to glutes.'},
+              {name:'Romanian deadlift (barbell)', sets:4, reps:'8–10', rest:'90s', note:'3-sec lower. Hinge from the hip. Feel hamstrings stretch at the bottom. Squeeze glutes at lockout.'},
+              {name:'Leg press (feet high and wide)', sets:3, reps:'10–12', rest:'90s', note:'High foot placement targets glutes and hamstrings. Push through heels. Full range.'},
+              {name:'Seated leg curl machine', sets:4, reps:'10–12', rest:'75s', note:'2-sec lower. Final set: drop the weight 20% and continue to failure.'},
+              {name:'Cable pull-through (low pulley)', sets:3, reps:'15–18', rest:'75s', note:'Hinge forward, drive hips to full extension. Squeeze glutes hard at the top.'},
+              {name:'Single-leg leg press', sets:3, reps:'12 each', rest:'75s', note:'Explosive drive through heel on the way up. Full range. Controls balance and symmetry.'},
+              {name:'Cable kickback (ankle strap, low pulley)', sets:3, reps:'15–20 each', rest:'60s', note:'Drive heel back and up. Squeeze hard at the top. Do not swing or rotate the hip.'},
+            ]
+          },
+          {
+            name: 'Tuesday — Shoulders & Arms',
+            exercises: [
+              {name:'Seated dumbbell shoulder press', sets:4, reps:'8–10', rest:'90s', note:'Heavy compound shoulder work first. Full overhead lockout. No leg drive. Strict form.'},
+              {name:'Cable lateral raise (single arm, low pulley)', sets:4, reps:'15–18 each', rest:'75s', note:'Lead with your elbow, not your wrist. Imagine pouring water from a pitcher. Constant cable tension beats dumbbell laterals for this exercise.'},
+              {name:'Seated dumbbell lateral raise', sets:3, reps:'12–15', rest:'60s', note:'Seated eliminates momentum. Slow and deliberate. Feel the medial delt working.'},
+              {name:'Cable face pull (rope, eye height)', sets:4, reps:'15–20', rest:'60s', note:'Pull to face. Thumbs back. External rotation at the end. Rear delts and rotator cuff.'},
+              {name:'Rear delt cable fly (bent over, dual low cable)', sets:3, reps:'15–18', rest:'60s', note:'Bilateral bent-over fly using both low pulleys. Rear delts appear 3x per week — they are the number one weak point that costs competitors placings.'},
+              {name:'EZ bar curl', sets:3, reps:'10–12', rest:'75s', note:'Full ROM. Supinate at the top. Slow 2-sec lower.'},
+              {name:'Cable tricep pushdown (rope)', sets:3, reps:'12–15', rest:'60s', note:'Elbows tucked. Spread the rope at the bottom. Extend fully each rep.'},
+              {name:'Incline dumbbell curl (hammer grip)', sets:3, reps:'12–15', rest:'60s', note:'Neutral grip on incline bench. Long head bicep emphasis. Full stretch at bottom.'},
+            ]
+          },
+          {
+            name: 'Wednesday — Back & Rear Delts',
+            exercises: [
+              {name:'Weighted pull-up or lat pulldown', sets:4, reps:'6–10', rest:'90s', note:'Full hang at bottom. Drive elbows down and back. Chin clears bar. Add weight when all reps are clean.'},
+              {name:'Seated cable row (V-bar, close grip)', sets:4, reps:'10–12', rest:'90s', note:'Full retraction. 2-sec hold at peak. Control the return. Back width and thickness.'},
+              {name:'Single-arm cable row (high pulley)', sets:3, reps:'12–15 each', rest:'75s', note:'Pull elbow down and back. Feel the lat working. Slight rotation at top.'},
+              {name:'Cable straight-arm pulldown (rope or bar)', sets:3, reps:'15–18', rest:'75s', note:'Arms straight. Pull through the lats. Constant tension on lat. Great for lat width.'},
+              {name:'Cable face pull (rope — rear delt focus)', sets:4, reps:'20', rest:'60s', note:'Rear delt maintenance. External rotation at end range every rep. High reps, light weight.'},
+              {name:'Chest-supported dumbbell row (incline bench)', sets:3, reps:'12–15', rest:'75s', note:'Chest on incline bench eliminates lower back involvement. Pure back rowing strength.'},
+            ]
+          },
+          {
+            name: 'Thursday — Glutes & Quads',
+            exercises: [
+              {name:'Leg press (feet low and shoulder-width)', sets:4, reps:'8–10', rest:'90s', note:'Low foot placement increases quad involvement. Leg press foot position changes everything: high and wide targets glutes and hams, low and narrow targets quads.'},
+              {name:'Hip thrust machine (volume focus)', sets:4, reps:'12–15', rest:'75s', note:'Slightly lighter than Monday. Higher reps for volume. 1-sec pause at top, 2-sec lower.'},
+              {name:'Seated leg extension', sets:4, reps:'12–15', rest:'75s', note:'Final set: drop set. Squeeze quad hard at full extension. Pause reps build thickness faster than swinging.'},
+              {name:'Cable sumo squat (low pulley, rope between legs)', sets:3, reps:'12–15', rest:'75s', note:'Wide stance, toes turned out. Cable keeps constant tension through full ROM. Adductor and glute emphasis.'},
+              {name:'Single-leg leg extension', sets:3, reps:'15 each', rest:'60s', note:'Unilateral. Addresses quad symmetry between legs.'},
+              {name:'Cable glute kickback (hip tilt)', sets:3, reps:'15–20 each', rest:'60s', note:'Slight forward hip tilt to maximise glute max stretch. Drive heel back and up.'},
+              {name:'Leg press calf raise', sets:4, reps:'15–20', rest:'60s', note:'Full range. Slow 2-sec lower. Pause at bottom for the stretch. Gastrocnemius target.'},
+            ]
+          },
+          {
+            name: 'Friday — Full Body Finisher',
+            exercises: [
+              {name:'Arnold press (dumbbell)', sets:4, reps:'10–12', rest:'90s', note:'Full rotation from palms facing you to palms facing forward. Anterior and medial delt. Full overhead lockout.'},
+              {name:'Cable lateral raise (bilateral, both ankle pulleys)', sets:4, reps:'15–18', rest:'75s', note:'Use both low pulleys simultaneously for bilateral lateral raises. Constant tension throughout full ROM.'},
+              {name:'Hip thrust machine (3-second pause)', sets:4, reps:'10–12', rest:'90s', note:'3-second isometric hold at full hip extension every rep. Pause reps are underrated — they build thickness faster than full-speed reps.'},
+              {name:'Cable Romanian deadlift (straight bar, low pulley)', sets:3, reps:'15–18', rest:'75s', note:'Hinge movement with cable for constant tension. Feel the hamstring stretch fully at the bottom.'},
+              {name:'Cable upright row (straight bar, wide grip)', sets:3, reps:'12–15', rest:'75s', note:'Wide grip to protect shoulder joint. Pull to chin height. Medial delt and upper trap.'},
+              {name:'Seated leg curl machine', sets:3, reps:'12–15', rest:'75s', note:'Hamstring detail work to finish the week. Controlled eccentric throughout.'},
+              {name:'Cable pull-through (wide sumo stance)', sets:3, reps:'15–20', rest:'60s', note:'Wide stance pull-through for inner glute and adductor emphasis. Drive hips fully forward at the top.'},
+            ]
+          }
+        ]
+      },
+      {
+        name: 'Phase 2 — Hypertrophy (Weeks 5–10)',
+        weeks: [5,6,7,8,9,10],
+        note: 'RPE 7–9. Rest 60–90s between sets. Primary growth phase. Increase loads weekly. Add drop sets and supersets as noted. Increase stair climber to 20–25 min each session.',
+        sessions: [
+          {
+            name: 'Monday — Glutes & Hamstrings (Hypertrophy)',
+            exercises: [
+              {name:'Hip thrust machine', sets:5, reps:'8–10', rest:'75s', note:'Increase load from Phase 1. 2-sec hold at top. Final set: drop set — strip weight 20% and continue to failure.'},
+              {name:'Romanian deadlift (barbell)', sets:4, reps:'8–10', rest:'90s', note:'Increase weight. 4-sec lower for maximum hamstring time under tension.'},
+              {name:'Leg press (feet high and wide)', sets:4, reps:'10–12', rest:'75s', note:'Add load. Push through heels. Final set: pause reps — 2-sec hold at bottom of each rep.'},
+              {name:'Seated leg curl machine (superset A1)', sets:4, reps:'12 + drop', rest:'SS', note:'Superset with cable kickback. Final set drop set. Maximum hamstring fatigue.'},
+              {name:'Cable kickback (SS A2)', sets:4, reps:'15–20 each', rest:'75s', note:'Immediately after leg curl. Squeeze hard at the top. No rest between superset pairs.'},
+              {name:'Cable pull-through', sets:3, reps:'15–18', rest:'60s', note:'Heavier than Phase 1. Explosive hip extension. Squeeze at top.'},
+              {name:'Single-leg leg press', sets:3, reps:'12 each', rest:'60s', note:'Increase load. Explosive concentric, controlled eccentric.'},
+            ]
+          },
+          {
+            name: 'Tuesday — Shoulders & Arms (Hypertrophy)',
+            exercises: [
+              {name:'Seated dumbbell shoulder press', sets:4, reps:'8–10', rest:'90s', note:'Increase load. Controlled descent. Explosive press.'},
+              {name:'Cable lateral raise (single arm, superset B1)', sets:4, reps:'15–18 each', rest:'SS', note:'Superset with seated DB lateral. Cable first for constant tension fatigue.'},
+              {name:'Seated dumbbell lateral raise (SS B2)', sets:4, reps:'12–15', rest:'60s', note:'Immediately after cable lateral. Maximum medial delt pump.'},
+              {name:'Cable face pull', sets:4, reps:'20', rest:'60s', note:'Maintain rear delt volume. High reps, constant tension.'},
+              {name:'Rear delt cable fly', sets:4, reps:'15–18', rest:'60s', note:'Increase load from Phase 1. Full range. Slow and deliberate.'},
+              {name:'EZ bar curl (drop set final set)', sets:3, reps:'10–12 + drop', rest:'75s', note:'Build weight each set. Drop set on final set to failure.'},
+              {name:'Cable tricep pushdown (rope)', sets:3, reps:'12–15', rest:'60s', note:'Heavier than Phase 1. Spread rope at bottom. Feel the tricep.'},
+              {name:'Incline dumbbell curl', sets:3, reps:'12–15', rest:'60s', note:'Increase load. Full stretch at bottom of every rep.'},
+            ]
+          },
+          {
+            name: 'Wednesday — Back & Rear Delts (Hypertrophy)',
+            exercises: [
+              {name:'Weighted pull-up or lat pulldown', sets:5, reps:'6–10', rest:'90s', note:'Add load or increase weight. Full range. Slow 3-sec lower.'},
+              {name:'Seated cable row', sets:4, reps:'10–12', rest:'90s', note:'Increase load. Hold peak contraction for 2 sec each rep.'},
+              {name:'Single-arm cable row (high pulley)', sets:4, reps:'12–15 each', rest:'75s', note:'Heavier than Phase 1. Controlled throughout.'},
+              {name:'Cable straight-arm pulldown', sets:3, reps:'15–18', rest:'60s', note:'Increase load. Arms straight throughout. Lat width focus.'},
+              {name:'Cable face pull (rear delt)', sets:4, reps:'20', rest:'60s', note:'Third rear delt session of the week. Never skip. Rear delts are the most underdeveloped muscle in bikini competitors.'},
+              {name:'Chest-supported dumbbell row', sets:4, reps:'12–15', rest:'75s', note:'Increase load. Strict form with chest on bench throughout.'},
+            ]
+          },
+          {
+            name: 'Thursday — Glutes & Quads (Hypertrophy)',
+            exercises: [
+              {name:'Leg press (feet low, shoulder-width)', sets:5, reps:'8–10', rest:'90s', note:'Increase load. Quad sweep development. Full depth.'},
+              {name:'Hip thrust machine (volume)', sets:5, reps:'12–15', rest:'75s', note:'More sets than Phase 1. 1-sec pause at top every rep. Increase load weekly.'},
+              {name:'Seated leg extension (superset C1)', sets:4, reps:'12–15 + drop', rest:'SS', note:'Superset with single-leg extension. Drop set on final set.'},
+              {name:'Single-leg leg extension (SS C2)', sets:4, reps:'15 each', rest:'60s', note:'Immediately after bilateral. Unilateral finishing burn.'},
+              {name:'Cable sumo squat', sets:3, reps:'12–15', rest:'75s', note:'Increase load. Wide stance, constant cable tension throughout.'},
+              {name:'Cable glute kickback', sets:4, reps:'15–20 each', rest:'60s', note:'Additional set vs Phase 1. Maximum glute isolation finish.'},
+              {name:'Leg press calf raise', sets:4, reps:'15–20', rest:'60s', note:'Increase load. Full range. Pause at the stretch each rep.'},
+            ]
+          },
+          {
+            name: 'Friday — Full Body Finisher (Hypertrophy)',
+            exercises: [
+              {name:'Arnold press (dumbbell)', sets:4, reps:'10–12', rest:'90s', note:'Increase load from Phase 1. Full rotation. Complete overhead lockout.'},
+              {name:'Cable lateral raise (bilateral)', sets:4, reps:'15–18', rest:'75s', note:'Increase load. Keep constant tension. Feel the medial delt burn.'},
+              {name:'Hip thrust machine (3-sec pause)', sets:5, reps:'10–12', rest:'90s', note:'An extra set vs Phase 1. 3-second isometric at the top of every rep.'},
+              {name:'Cable Romanian deadlift', sets:4, reps:'15–18', rest:'75s', note:'Increase load. 3-sec lower. Feel the full hamstring stretch.'},
+              {name:'Cable upright row', sets:3, reps:'12–15', rest:'75s', note:'Wide grip. Pull to chin. Upper trap and medial delt.'},
+              {name:'Seated leg curl machine', sets:4, reps:'12–15', rest:'60s', note:'Extra set vs Phase 1. Hamstring detail and symmetry.'},
+              {name:'Cable pull-through (sumo stance)', sets:4, reps:'15–20', rest:'60s', note:'Extra set. Drive hips explosively to full extension. Squeeze hard at top.'},
+            ]
+          }
+        ]
+      },
+      {
+        name: 'Phase 3 — Peak (Weeks 11–16)',
+        weeks: [11,12,13,14,15,16],
+        note: 'RPE 8–9+. Rest 45–60s between sets. High volume, high frequency. Maintain muscle, increase stair climber to 25–30 min. Focus on muscle fullness and condition. Week 15 = deload. Week 16 = peak week.',
+        sessions: [
+          {
+            name: 'Monday — Glutes & Hamstrings (Peak)',
+            exercises: [
+              {name:'Hip thrust machine (peak load)', sets:5, reps:'8–10', rest:'75s', note:'Heaviest loads of the programme. 2-sec pause at top. Drop set on final two sets.'},
+              {name:'Romanian deadlift (peak)', sets:5, reps:'8–10', rest:'90s', note:'Peak loading. 4-sec eccentric. Maximum posterior chain stimulus.'},
+              {name:'Leg press (feet high and wide)', sets:4, reps:'10–12', rest:'60s', note:'Reduce rest to 60s to increase metabolic stress. Maintain load from Phase 2.'},
+              {name:'Seated leg curl machine (drop set)', sets:4, reps:'10–12 + drop', rest:'60s', note:'Drop set every set in Phase 3. Maximum hamstring fatigue and conditioning.'},
+              {name:'Cable pull-through', sets:4, reps:'15–18', rest:'60s', note:'Extra set vs Phase 2. Explosive hip extension. Conditioning and detail.'},
+              {name:'Cable kickback', sets:4, reps:'15–20 each', rest:'45s', note:'Shorter rest. Higher conditioning demand. Squeeze and hold 1 sec at top.'},
+              {name:'Single-leg leg press', sets:3, reps:'15 each', rest:'60s', note:'Higher reps in peak phase for conditioning and symmetry.'},
+            ]
+          },
+          {
+            name: 'Tuesday — Shoulders & Arms (Peak)',
+            exercises: [
+              {name:'Seated dumbbell shoulder press', sets:5, reps:'8–10', rest:'75s', note:'Peak shoulder load. Controlled and precise. Full ROM.'},
+              {name:'Cable lateral raise (single arm)', sets:5, reps:'15–18 each', rest:'60s', note:'Extra set in peak phase. Medial delt width is a key judging criterion.'},
+              {name:'Seated dumbbell lateral raise (superset)', sets:4, reps:'12–15', rest:'60s', note:'Superset with cable lateral. Maximum medial delt volume.'},
+              {name:'Cable face pull', sets:5, reps:'20', rest:'45s', note:'5 sets in peak phase. Rear delt conditioning and shoulder health.'},
+              {name:'Rear delt cable fly', sets:4, reps:'15–20', rest:'45s', note:'Shorter rest, higher reps. Conditioning the rear delts for stage.'},
+              {name:'EZ bar curl', sets:4, reps:'10–12', rest:'60s', note:'Maintain arm size. Drop set on final set.'},
+              {name:'Cable tricep pushdown', sets:4, reps:'12–15', rest:'60s', note:'Arm conditioning. Tight, defined tricep for stage.'},
+            ]
+          },
+          {
+            name: 'Wednesday — Back & Rear Delts (Peak)',
+            exercises: [
+              {name:'Weighted pull-up or lat pulldown', sets:5, reps:'6–10', rest:'75s', note:'Maintain back width. Full range. Controlled throughout.'},
+              {name:'Seated cable row', sets:5, reps:'10–12', rest:'75s', note:'Back thickness for stage. Maximum retraction. Hold peak contraction 2 sec.'},
+              {name:'Single-arm cable row', sets:4, reps:'12–15 each', rest:'60s', note:'Unilateral for symmetry. Peak phase addresses any side-to-side imbalances.'},
+              {name:'Cable straight-arm pulldown', sets:4, reps:'15–18', rest:'60s', note:'Lat width detail. Constant tension throughout full ROM.'},
+              {name:'Cable face pull', sets:5, reps:'20', rest:'45s', note:'5 sets. Third rear delt session of the week. Non-negotiable in peak phase.'},
+              {name:'Chest-supported dumbbell row', sets:4, reps:'12–15', rest:'60s', note:'Back detail. Strict, chest-supported throughout. No momentum.'},
+            ]
+          },
+          {
+            name: 'Thursday — Glutes & Quads (Peak)',
+            exercises: [
+              {name:'Leg press (feet low, shoulder-width)', sets:5, reps:'8–12', rest:'75s', note:'Peak quad volume. Drop set on final set. Quad sweep conditioning.'},
+              {name:'Hip thrust machine (volume)', sets:5, reps:'12–15', rest:'60s', note:'High volume glute conditioning. 1-sec pause at top. Short rest for metabolic stress.'},
+              {name:'Seated leg extension (drop set every set)', sets:5, reps:'12–15 + drop', rest:'60s', note:'Drop set every working set in peak phase. Maximum quad conditioning.'},
+              {name:'Cable sumo squat', sets:4, reps:'12–15', rest:'60s', note:'Inner thigh and glute sweep. Constant cable tension.'},
+              {name:'Cable glute kickback', sets:4, reps:'15–20 each', rest:'45s', note:'Short rest. High reps. Glute isolation conditioning for stage.'},
+              {name:'Leg press calf raise', sets:5, reps:'15–20', rest:'45s', note:'Calf conditioning. Full range every rep. Pause at the stretch.'},
+            ]
+          },
+          {
+            name: 'Friday — Full Body Finisher (Peak)',
+            exercises: [
+              {name:'Arnold press (dumbbell)', sets:5, reps:'10–12', rest:'75s', note:'Peak shoulder volume. Full rotation every rep. Complete overhead lockout.'},
+              {name:'Cable lateral raise (bilateral)', sets:5, reps:'15–20', rest:'60s', note:'5 sets in peak phase. Medial delt width for stage. Constant tension.'},
+              {name:'Hip thrust machine (3-sec pause)', sets:5, reps:'10–12', rest:'75s', note:'Peak glute conditioning. 3-second hold at full extension every single rep.'},
+              {name:'Cable Romanian deadlift', sets:4, reps:'15–18', rest:'60s', note:'Hamstring detail and conditioning. Feel the stretch fully on every rep.'},
+              {name:'Cable upright row', sets:4, reps:'12–15', rest:'60s', note:'Shoulder and upper trap conditioning. Wide grip throughout.'},
+              {name:'Seated leg curl machine', sets:4, reps:'12–15', rest:'45s', note:'Short rest for conditioning. Hamstring detail to finish the week.'},
+              {name:'Cable pull-through (sumo)', sets:4, reps:'15–20', rest:'45s', note:'Conditioning finisher. Maximum hip extension. Squeeze and hold at the top.'},
+            ]
+          }
+        ]
+      }
+    ]
+  }
+
 ];
 
 
